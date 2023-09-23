@@ -2,7 +2,7 @@ Estructura General
 
 0. Generalidades
 > - Qué es un marco de trabajo?
-> - Qué es SCRUM
+> - Qué es SCRUM?
 
 1. Data Engineer
 > - Qué es un stack tecnológico?
