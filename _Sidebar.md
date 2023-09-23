@@ -1,12 +1,13 @@
 Estructura General
 
+0. Generalidades
+> - 
+
 1. Data Engineer
-> * Stack Tecnológico
-> * Google Cloud
+> - Qué es un stack tecnológico?
 
 2. Data Scientist
-> * Qué es Machine Learning?
-> * Modelo de regresión lineal
+> - Qué es Machine Learning?
 
 3. Data Analyst
-> * Qué es la teoría del color?
+> - Qué es la teoría del color?
