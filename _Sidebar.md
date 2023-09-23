@@ -1,14 +1,14 @@
 Estructura General
 
-0. Generalidades
+Generalidades
 > - Qué es un marco de trabajo?
 > - Qué es SCRUM?
 
-1. Data Engineer
+Data Engineer
 > - Qué es un stack tecnológico?
 
-2. Data Scientist
+Data Scientist
 > - Qué es Machine Learning?
 
-3. Data Analyst
+Data Analyst
 > - Qué es la teoría del color?
