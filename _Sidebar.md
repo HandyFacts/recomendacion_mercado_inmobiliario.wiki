@@ -3,6 +3,7 @@ Estructura General
 Generalidades
 > - Qué es un marco de trabajo?
 > - Qué es SCRUM?
+> - Qué es una recesión económica?
 
 Data Engineer
 > - Qué es un stack tecnológico?
