@@ -4,6 +4,7 @@ Generalidades
 > - Qué es un marco de trabajo?
 > - Qué es SCRUM?
 > - Qué es una recesión económica?
+> - Qué es un stack tecnológico?
 
 Data Engineer
 > - Qué es un stack tecnológico?
