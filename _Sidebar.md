@@ -1,5 +1,8 @@
 # Estructura General
 
+## Home
+> - [¡Bienvenido a la Wiki del Proyecto! ](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki)
+
 ## Generalidades
 > - [Qué es un marco de trabajo?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Marco-de-trabajo) (Issue #6)
 > - [Qué es SCRUM?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Marco-de-trabajo-SCRUM) (Issue #6)
