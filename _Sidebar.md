@@ -9,7 +9,8 @@
 > - [Qué es una recesión económica?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Recesi%C3%B3n-econ%C3%B3mica) (Issue #5) 
 > - [Qué es un stack tecnológico?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-Tecnol%C3%B3gico) (Issue #14) 
 > - [Responsabilidades del equipo de Data dentro de un proyecto](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Responsabilidades-del-equipo-de-Data) (Issue #3) 
-> - [Alcance del proyecto](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Alcance-del-proyecto) (Issue #5) 
+> - [Alcance del proyecto](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Alcance-del-proyecto) (Issue #5)
+> - [Analisis Exploratorio de Datos EDA](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Proceso-de-EDA)
 
 ## Data Engineer
 > - 
