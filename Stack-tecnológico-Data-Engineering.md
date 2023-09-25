@@ -13,6 +13,28 @@ En primera instancia, la tecnología predominante será **Django**, un framework
 6. **Serialización y validación de datos**: DjangoRestFramework incluye potentes herramientas para la serialización y validación de datos, lo que facilita la gestión de datos entrantes y salientes en nuestra aplicación.
 7. **Autenticación y autorización**: DjangoRestFramework proporciona sólido soporte para autenticación y autorización, lo que nos permite implementar una capa de seguridad sólida en nuestra API.
 
+El **Back-end** se encontrará en la carpeta ./Backend
+```bash
+cd .\Backend
+```
++ Se recomienda crear un entorno virtual con python
+```bash
+py -m venv .venv
+```
+(.venv se puede remplazar por el nombre que tú quieras)
++ Para activar el entorno virtual en windows:
+```bash
+.\.venv\Scripts\activate
+```
++ Una vez dentro del entorno virtual, es necesario instalar todas las dependencias que estan dentro de requierements.txt
+```bash
+pip install -r requirements.txt
+```
++ Y por último inicializar el servidor django
+```
+py manage.py runserver
+```
+
 ### <u>Front-end<u/>
 
 Para definir las tecnologías que utilizaremos en el front-end de nuestro proyecto, hemos considerado varios factores clave, incluyendo velocidad, modularidad y compatibilidad. Después de una cuidadosa evaluación, hemos decidido utilizar React como nuestra biblioteca de desarrollo front-end.
