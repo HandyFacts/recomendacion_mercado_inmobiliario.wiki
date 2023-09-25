@@ -1,6 +1,6 @@
 # Definición del stack tecnológico a usar y justificación
 En primera instancia, la tecnología predominante será **Django**, un framework open source escrito en **Python** basado en el Modelo-Vista-Controlador (MVC). Hemos elegido Django como el corazón de nuestro stack tecnológico por varias razones:
-### <u>Backend<u/>
+### <u>Back-end<u/>
 ![Django](https://img.shields.io/badge/Django-4.2.5-green)
 ![Python](https://img.shields.io/badge/Python-3.11.5-blue)
 ![DjangoRestFramework](https://img.shields.io/badge/DjangoRestFramework-3.14-red)
@@ -12,3 +12,24 @@ En primera instancia, la tecnología predominante será **Django**, un framework
 5. **API robusta y flexible**: DjangoRestFramework nos permite diseñar APIs RESTful de manera sencilla y eficiente. Esto es esencial para nuestra aplicación, ya que queremos ofrecer un servicio web que sea altamente consumible y pueda interactuar con diversas plataformas y clientes.
 6. **Serialización y validación de datos**: DjangoRestFramework incluye potentes herramientas para la serialización y validación de datos, lo que facilita la gestión de datos entrantes y salientes en nuestra aplicación.
 7. **Autenticación y autorización**: DjangoRestFramework proporciona sólido soporte para autenticación y autorización, lo que nos permite implementar una capa de seguridad sólida en nuestra API.
+
+### <u>Front-end<u/>
+
+Para definir las tecnologías que utilizaremos en el front-end de nuestro proyecto, hemos considerado varios factores clave, incluyendo velocidad, modularidad y compatibilidad. Después de una cuidadosa evaluación, hemos decidido utilizar React como nuestra biblioteca de desarrollo front-end.
+
+![React](https://img.shields.io/badge/React-18.2-blue)
+
+**React** se ha convertido en una elección muy popular en la comunidad de desarrollo web por varias razones:
+
+1. **Rendimiento**: React utiliza un sistema de virtual DOM que permite actualizaciones eficientes y rápidas de la interfaz de usuario, minimizando el tiempo de carga y mejorando la velocidad de respuesta.
+
+2. **Modularidad**: React se basa en componentes, lo que facilita la creación y el mantenimiento de interfaces de usuario complejas. Los componentes son unidades independientes que pueden reutilizarse en todo el proyecto.
+
+3. **Gran comunidad y ecosistema**: React tiene una comunidad activa y un ecosistema de bibliotecas y herramientas que lo respaldan. Esto significa que podemos acceder a una amplia variedad de recursos y soluciones para acelerar nuestro desarrollo.
+
+4. **Compatibilidad**: React es compatible con una variedad de bibliotecas y herramientas, lo que nos brinda flexibilidad para integrar otras tecnologías que puedan ser necesarias en el proyecto.
+
+Es importante mencionar que ante la necesidad de la creación de graficos e informacion matemática entonces es posible que se agregen tecnologías como **Plotly o Streamlit** 
+
+![Streamlit](https://img.shields.io/badge/Streamlit-1.27.0-orange)
+![Plotly](https://img.shields.io/badge/Plotly-5.17.0-lightblue)
