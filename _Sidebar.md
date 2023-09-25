@@ -5,6 +5,7 @@ Generalidades
 > - Qué es SCRUM?
 > - Qué es una recesión económica?
 > - Qué es un stack tecnológico?
+> - Responsabilidades del equipo de Data dentro de un proyecto
 
 Data Engineer
 > - Qué es un stack tecnológico?
