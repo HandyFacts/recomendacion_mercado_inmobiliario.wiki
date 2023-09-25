@@ -21,7 +21,7 @@ Aquí encontrarás una vasta colección de recursos, tutoriales, guías y docume
 > - [Alcance del proyecto](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Alcance-del-proyecto) (Issue #5) 
 
 ## Data Engineer
-> - 
+> - [Stack tecnológico](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-tecnol%C3%B3gico-Data-Engineering)
 
 ## Data Scientist
 > - 
