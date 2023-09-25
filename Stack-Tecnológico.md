@@ -1,4 +1,4 @@
-## Qué es un stack tecnológico?
+# Qué es un stack tecnológico?
 
 Un stack tecnológico, en el contexto del análisis, ciencia e ingeniería de datos, se refiere a un conjunto de herramientas, tecnologías y plataformas que se utilizan de manera conjunta para realizar diversas tareas relacionadas con el procesamiento, almacenamiento, análisis y visualización de datos. Estas herramientas se organizan en capas o componentes que trabajan juntos para abordar los desafíos específicos de gestionar y analizar datos de manera eficiente y efectiva.
 
