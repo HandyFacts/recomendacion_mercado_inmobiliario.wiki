@@ -110,7 +110,9 @@ Utiliza IAM para gestionar los permisos de acceso a tus buckets y objetos en Goo
 - [Guía de inicio rápido de Google Cloud Storage](https://cloud.google.com/storage/docs/quickstart-console)
 
 ---
-## Google Cloud Functions con Python - Guía de Uso
+### <u>Google Cloud Functions<u/>
+
+### Google Cloud Functions con Python - Guía de Uso
 
 ### Introducción
 
