@@ -84,17 +84,17 @@ Google Cloud Storage es un servicio de almacenamiento en la nube que permite alm
 
 Un bucket es un contenedor para almacenar tus datos en Google Cloud Storage.
 
-1. **Accede al [Console de GCP](https://console.cloud.google.com/).
-2. **Ve a "Almacenamiento" > "Cloud Storage".
-3. **Haz clic en "Crear balde".
-4. **Sigue las instrucciones para configurar el bucket.
+1. Accede al [Console de GCP](https://console.cloud.google.com/).
+2. Ve a "Almacenamiento" > "Cloud Storage".
+3. Haz clic en "Crear balde".
+4. Sigue las instrucciones para configurar el bucket.
 
 ### Subir archivos a un bucket
 
-1. **Accede al [Console de GCP](https://console.cloud.google.com/).
-2. **Ve a "Almacenamiento" > "Cloud Storage" > "Explorador".
-3. **Haz clic en el bucket al que quieres subir archivos.
-4. **Haz clic en "Cargar archivos" y selecciona los archivos que desees cargar.
+1. Accede al [Console de GCP](https://console.cloud.google.com/).
+2. Ve a "Almacenamiento" > "Cloud Storage" > "Explorador".
+3. Haz clic en el bucket al que quieres subir archivos.
+4. Haz clic en "Cargar archivos" y selecciona los archivos que desees cargar.
 
 ### Acceder a archivos desde un bucket
 
