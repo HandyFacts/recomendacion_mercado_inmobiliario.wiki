@@ -3,7 +3,7 @@
 
 ## Introducción
 
->- Google Cloud Storage es un servicio de almacenamiento en la nube que permite almacenar y acceder a datos en la infraestructura de Google. Este README proporciona una guía básica para empezar a trabajar con Google Cloud Storage.
+Google Cloud Storage es un servicio de almacenamiento en la nube que permite almacenar y acceder a datos en la infraestructura de Google. Este README proporciona una guía básica para empezar a trabajar con Google Cloud Storage.
 
 ## Configuración inicial
 
