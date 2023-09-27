@@ -58,7 +58,7 @@ Es importante mencionar que ante la necesidad de la creación de graficos e info
 
 ### <u>Google Cloud Storage<u/>
 
-# Google Cloud Storage - Guía de Uso
+#### Google Cloud Storage - Guía de Uso
 
 ## Introducción
 
