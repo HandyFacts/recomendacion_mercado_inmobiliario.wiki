@@ -109,3 +109,80 @@ Utiliza IAM para gestionar los permisos de acceso a tus buckets y objetos en Goo
 - [Documentación oficial de Google Cloud Storage](https://cloud.google.com/storage/docs)
 - [Guía de inicio rápido de Google Cloud Storage](https://cloud.google.com/storage/docs/quickstart-console)
 
+---
+## Google Cloud Functions con Python - Guía de Uso
+
+### Introducción
+
+Google Cloud Functions es un servicio sin servidor que permite ejecutar código en respuesta a eventos en la infraestructura de Google Cloud. Esta guía te ayudará a comenzar a trabajar con Google Cloud Functions utilizando Python y cómo escribir y desplegar código desde tu entorno local.
+
+### Configuración inicial
+
+1. **Crear una cuenta de Google Cloud Platform (GCP)**:
+   Si no tienes una cuenta, crea una en [Google Cloud Platform](https://cloud.google.com/).
+
+2. **Crear un proyecto en GCP**:
+   Accede al [Console de GCP](https://console.cloud.google.com/), crea un proyecto nuevo y selecciona una ubicación para tu proyecto.
+
+3. **Habilitar Google Cloud Functions**:
+   En el menú de navegación, ve a "Computación" > "Cloud Functions" y habilita el servicio.
+
+4. **Configurar la CLI de Google Cloud**:
+   Instala la [Google Cloud SDK](https://cloud.google.com/sdk) en tu entorno local y autentica tu cuenta con `gcloud auth login`.
+
+5. **Instalar las herramientas necesarias para Python**:
+   Asegúrate de tener Python instalado en tu sistema. Luego, instala las herramientas necesarias con pip:
+   ```bash
+   pip install functions-framework
+   ```
+
+### Uso básico
+
+#### Escribir una función de Python
+
+1. **Crear un directorio para tu proyecto**:
+   Crea un directorio para tu proyecto y colócate en él:
+   ```bash
+   mkdir mi_proyecto
+   cd mi_proyecto
+   ```
+
+2. **Crear un archivo Python para tu función**:
+   Crea un archivo llamado `main.py` y escribe tu función en él. Por ejemplo:
+   ```python
+   def hello_world(request):
+       return '¡Hola, mundo!'
+   ```
+
+3. **Ejecutar la función localmente**:
+   Utiliza `functions-framework` para ejecutar la función en tu entorno local:
+   ```bash
+   functions-framework --target=hello_world
+   ```
+
+#### Desplegar la función a Google Cloud Functions
+
+1. **Desplegar la función**:
+   Utiliza `gcloud` para desplegar tu función a Google Cloud Functions:
+   ```bash
+   gcloud functions deploy hello_world \
+     --runtime python310 \
+     --trigger-http \
+     --allow-unauthenticated
+   ```
+
+2. **Acceder a la función desplegada**:
+   Una vez desplegada, podrás acceder a tu función a través de la URL proporcionada por Google Cloud Functions.
+
+#### Administración y monitoreo
+
+Utiliza la [Consola de Google Cloud](https://console.cloud.google.com/functions) para administrar y monitorear tus funciones. Puedes ver registros, establecer disparadores, configurar permisos, etc.
+
+#### Recursos adicionales
+
+- [Documentación oficial de Google Cloud Functions con Python](https://cloud.google.com/functions/docs/quickstart-python)
+- [Referencia de la CLI de Google Cloud Functions](https://cloud.google.com/sdk/gcloud/reference/functions)
+
+---
+
+Este README proporciona una visión general de cómo empezar a usar Google Cloud Functions con Python desde tu entorno local. Asegúrate de consultar la documentación oficial de Google Cloud Functions para obtener información detallada sobre todas las características y opciones disponibles.
