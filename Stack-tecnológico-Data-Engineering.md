@@ -1,4 +1,71 @@
-# Definición del stack tecnológico a usar y justificación
+
+# Recomendacion Mercado Inmobiliario - Ingeniería de Datos en Google Cloud
+
+## Descripción
+
+Breve descripción del proyecto de ingeniería de datos y su propósito.
+
+## Stack Tecnológico
+
+### 1. Plataforma de Nube
+
+- *Google Cloud Platform (GCP):* Plataforma en la nube que utilizamos para almacenar, procesar y gestionar nuestros datos.
+
+### 2. Almacenamiento de Datos
+
+- *Google Cloud Storage (GCS):* Almacenamiento en la nube escalable para datos en bruto y procesados.
+
+### 3. Procesamiento de Datos
+
+- *Google Cloud Dataflow:* Procesamiento de datos en tiempo real y por lotes.
+
+### 4. Orquestación de Trabajos
+
+- *Google Cloud Composer:* Orquestación de flujos de trabajo y tareas.
+
+### 5. Bases de Datos
+
+- *Google BigQuery:* Almacenamiento y análisis de datos a gran escala.
+
+### 6. Programación y Desarrollo
+
+- *Python:* Lenguaje principal para la escritura de scripts y transformaciones de datos.
+
+## Estructura del Proyecto
+
+Descripción de la estructura de directorios y organización del proyecto.
+
+## Flujo de Datos
+
+Explicación detallada del flujo de datos en el proyecto, desde la ingesta hasta la entrega.
+
+## Configuración
+
+Instrucciones para configurar las credenciales de GCP y cualquier otro requisito de configuración.
+
+## Uso
+
+Instrucciones sobre cómo ejecutar y utilizar los flujos de trabajo de ingeniería de datos en Google Cloud.
+
+## Contribución
+
+Información sobre cómo contribuir al proyecto, pautas de estilo de código y procesos de revisión de código.
+
+## Licencia
+
+Indicación de la licencia bajo la cual se distribuye el proyecto.
+
+## Contacto
+
+Cómo ponerse en contacto con el equipo de desarrollo o el mantenedor del proyecto.
+
+## Agradecimientos
+
+Agradecimientos a personas, organizaciones o proyectos de código abierto que hayan contribuido al desarrollo de este proyecto.
+
+---
+
+# Definición del stack tecnológico a usar y justificación 
 En primera instancia, la tecnología predominante será **Django**, un framework open source escrito en **Python** basado en el Modelo-Vista-Controlador (MVC). Hemos elegido Django como el corazón de nuestro stack tecnológico por varias razones:
 ### <u>Back-end<u/>
 ![Django](https://img.shields.io/badge/Django-4.2.5-green)
