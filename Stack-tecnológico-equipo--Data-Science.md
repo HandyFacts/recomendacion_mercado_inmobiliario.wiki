@@ -1,6 +1,6 @@
 En nuestro proyecto participación, empleamos una serie de tecnologías y bibliotecas con propósitos específicos. A continuación, presentamos estas tecnologías de manera concisa y explicamos en detalle por qué las incorporamos:
 
-### Lenguaje de Programación - Python
+### Lenguaje de Programación
 
 - [![Python](https://img.shields.io/badge/Python-3.7%20%7C%203.8%20%7C%203.9-blue?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
   - **Utilidad:** Python es el lenguaje de programación central en nuestro proyecto debido a su versatilidad y a la abundante disponibilidad de bibliotecas especializadas en análisis de datos y aprendizaje automático. Python sirve como el medio principal de comunicación con la computadora, permitiéndonos realizar cálculos y modelado de datos de manera efectiva.
