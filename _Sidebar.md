@@ -29,3 +29,9 @@
 >> - [Otras Tecnologías](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-tecnol%C3%B3gico-equipo--Data-Science#otras-tecnolog%C3%ADas)
 ## Data Analyst
 > - [Stack Tecnológico](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-Tecnol%C3%B3gico--Data-Analyst)
+>> - [Lenguaje de Programación - Python](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-Tecnol%C3%B3gico--Data-Analyst#lenguaje-de-programaci%C3%B3n---python)
+>> - [Entorno Interactivo - Jupyter Notebook](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-Tecnol%C3%B3gico--Data-Analyst#entorno-interactivo---jupyter-notebook)
+>> - [Herramienta de Visualización - Power BI](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-Tecnol%C3%B3gico--Data-Analyst#herramienta-de-visualizaci%C3%B3n---power-bi)
+>> - [Biblioteca de Visualización - Matplotlib](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-Tecnol%C3%B3gico--Data-Analyst#biblioteca-de-visualizaci%C3%B3n---matplotlib)
+>> - [Comunicación en Equipo - Slack](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-Tecnol%C3%B3gico--Data-Analyst#comunicaci%C3%B3n-en-equipo---slack)
+>> - [Videoconferencias - Google Meet](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-Tecnol%C3%B3gico--Data-Analyst#videoconferencias---google-meet)
