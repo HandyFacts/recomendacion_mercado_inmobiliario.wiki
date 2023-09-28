@@ -17,7 +17,7 @@
 >> - [Backend](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-tecnol%C3%B3gico-Data-Engineering#back-end)
 >> - [Frontend](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-tecnol%C3%B3gico-Data-Engineering#front-end)
 >> - [Google Cloud Storage](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-tecnol%C3%B3gico-Data-Engineering#google-cloud-storage)
->> - [Google Cloud Funtions](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-tecnol%C3%B3gico-Data-Engineering#)
+>> - [Google Cloud Funtions](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-tecnol%C3%B3gico-Data-Engineering#google-cloud-functions)
 
 ## Data Scientist
 > - 
