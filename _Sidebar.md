@@ -22,6 +22,6 @@
 
 ## Data Scientist
 > - [Stack tecnologico](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-tecnol%C3%B3gico-equipo--Data-Science)
-
+>> - [Lenguaje de Programación - Python](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-tecnol%C3%B3gico-equipo--Data-Science#lenguaje-de-programaci%C3%B3n---python)
 ## Data Analyst
 > - 
