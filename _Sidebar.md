@@ -28,4 +28,4 @@
 >> - [Manipulación de Datos y Visualización](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-tecnol%C3%B3gico-equipo--Data-Science#manipulaci%C3%B3n-de-datos-y-visualizaci%C3%B3n)
 >> - [Otras Tecnologías](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-tecnol%C3%B3gico-equipo--Data-Science#otras-tecnolog%C3%ADas)
 ## Data Analyst
-> - 
+> - [Stack Tecnológico](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-Tecnol%C3%B3gico--Data-Analyst)
