@@ -24,7 +24,7 @@ Aquí encontrarás una vasta colección de recursos, tutoriales, guías y docume
 > - [Stack tecnológico](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-tecnol%C3%B3gico-Data-Engineering)
 
 ## Data Scientist
-> - 
+> - [Stack tecnologico](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-tecnol%C3%B3gico-equipo--Data-Science)
 
 ## Data Analyst
 > - 
