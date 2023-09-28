@@ -1,9 +1,6 @@
 
 # Recomendacion Mercado Inmobiliario - Ingeniería de Datos en Google Cloud
 
-## Descripción
-
-Breve descripción del proyecto de ingeniería de datos y su propósito.
 
 ## Stack Tecnológico
 
