@@ -3,7 +3,7 @@ En nuestro proyecto participación, empleamos una serie de tecnologías y biblio
 ### Lenguaje de Programación
 
 - [![Python](https://img.shields.io/badge/Python-3.7%20%7C%203.8%20%7C%203.9-blue?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-  - **Utilidad:** Python es el lenguaje de programación central en nuestro proyecto debido a su versatilidad y a la abundante disponibilidad de bibliotecas especializadas en análisis de datos y aprendizaje automático. Python sirve como el medio principal de comunicación con la computadora, permitiéndonos realizar cálculos y modelado de datos de manera efectiva.
+  - **Utilidad:** Python es el lenguaje de programación central en nuestro proyecto debido a su versatilidad y a la abundante disponibilidad de bibliotecas especializadas en análisis de datos y aprendizaje automático.
 
 ### Bibliotecas Principales
 
@@ -15,7 +15,7 @@ En nuestro proyecto participación, empleamos una serie de tecnologías y biblio
 #### Statsmodels
 
 - [![Statsmodels](https://img.shields.io/badge/Statsmodels-Latest-red?style=for-the-badge&logo=python&logoColor=white)](https://www.statsmodels.org/)
-  - **Utilidad:** Statsmodels se emplea para llevar a cabo análisis estadísticos y modelado de datos. Su utilidad principal radica en su capacidad para identificar relaciones estadísticas y patrones en los datos, lo que es esencial para la toma de decisiones informadas en el proyecto.
+  - **Utilidad:** Statsmodels se emplea para llevar a cabo análisis estadísticos y modelado de datos. Su utilidad principal radica en su capacidad para identificar relaciones estadísticas y patrones en los datos, lo que es esencial para la toma de decisiones en el proyecto.
 
 #### Pandas
 
