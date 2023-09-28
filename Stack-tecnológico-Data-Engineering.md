@@ -215,7 +215,8 @@ Haz clic en "Crear" para crear el trabajo programado con la configuración espec
 
 
 
-# Definición del stack tecnológico a usar y justificación 
+# Definición del stack tecnológico a usar y justificación Back-end y Front-end
+
 En primera instancia, la tecnología predominante será **Django**, un framework open source escrito en **Python** basado en el Modelo-Vista-Controlador (MVC). Hemos elegido Django como el corazón de nuestro stack tecnológico por varias razones:
 ### <u>Back-end<u/>
 ![Django](https://img.shields.io/badge/Django-4.2.5-green)
