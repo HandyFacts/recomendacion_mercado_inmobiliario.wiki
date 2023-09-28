@@ -186,5 +186,55 @@ Utiliza la [Consola de Google Cloud](https://console.cloud.google.com/functions)
 - [Referencia de la CLI de Google Cloud Functions](https://cloud.google.com/sdk/gcloud/reference/functions)
 
 ---
+### <u>Google Cloud Scheduler<u/>
 
-Este README proporciona una visión general de cómo empezar a usar Google Cloud Functions con Python desde tu entorno local. Asegúrate de consultar la documentación oficial de Google Cloud Functions para obtener información detallada sobre todas las características y opciones disponibles.
+#### Paso 1: Acceder a Google Cloud Scheduler
+
+1. Accede a [Google Cloud Console](https://console.cloud.google.com/).
+2. Selecciona tu proyecto.
+
+#### Paso 2: Crear un trabajo programado
+
+1. En la barra lateral, selecciona "Scheduler" (Programador).
+
+2. Haz clic en "Crear Trabajo Programado".
+
+3. **Nombre del trabajo programado**: Asigna un nombre descriptivo para el trabajo programado.
+
+4. **Frecuencia**: Configura la frecuencia y el horario en el que deseas que se ejecute el trabajo programado. Utiliza la notación cron para definir el horario.
+
+5. **Zona horaria**: Selecciona la zona horaria en la que se ejecutará el trabajo programado.
+
+6. **Descripción**: Opcionalmente, proporciona una descripción del trabajo programado.
+
+#### Paso 3: Configurar la acción
+
+1. En la sección "Objetivo", selecciona "Pub/Sub".
+
+2. **Tema**: Selecciona un tema de Pub/Sub existente o crea uno nuevo. Este tema será el mecanismo a través del cual se invocará tu función.
+
+3. **Cuerpo del mensaje**: Puedes especificar un cuerpo del mensaje si es necesario para tu función. Por defecto, es posible que no necesites cambiar esto.
+
+#### Paso 4: Crear el trabajo programado
+
+Haz clic en "Crear" para crear el trabajo programado con la configuración especificada.
+
+#### Paso 5: Configurar la función para ser invocada
+
+1. Accede a la página de [Google Cloud Functions](https://console.cloud.google.com/functions).
+
+2. Selecciona la función que deseas que se ejecute cuando se dispare el trabajo programado.
+
+3. Haz clic en "Editar" para modificar la función.
+
+4. En la sección "Desencadenadores", haz clic en "Agregar desencadenador".
+
+5. Selecciona "Pub/Sub" como el tipo de desencadenador.
+
+6. **Tema**: Ingresa el nombre del tema de Pub/Sub que especificaste en la configuración del trabajo programado.
+
+#### Paso 6: Probar y verificar
+
+1. Espera a que el trabajo programado se active de acuerdo con la frecuencia que especificaste.
+
+2. Verifica que la función se esté ejecutando correctamente a través del registro de funciones o cualquier otro mecanismo que hayas implementado para la función.
