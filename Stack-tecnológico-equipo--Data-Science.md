@@ -68,12 +68,7 @@ En nuestro proyecto participación, empleamos una serie de tecnologías y biblio
 - [![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-Latest-blue?style=for-the-badge&logo=visual-studio-code&logoColor=white)](https://code.visualstudio.com/)
   - **Utilidad:** Visual Studio Code es un entorno de desarrollo altamente personalizable y eficiente que facilita la escritura y depuración de código. Su utilidad radica en su capacidad para mejorar la productividad y la calidad del código.
 
-### Plataforma de Colaboración
 
-#### GitHub
-
-- [![GitHub](https://img.shields.io/badge/GitHub-Latest-blue?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
-  - **Utilidad:** GitHub actúa como una plataforma central para la colaboración en el proyecto. Facilita el alojamiento del código, la colaboración en equipo, el seguimiento de problemas y soluciones, y la gestión de tareas de manera organizada.
 
 Estas tecnologías y herramientas desempeñan un papel crítico en la recopilación, procesamiento y análisis de datos, así como en la construcción de modelos de predicción. En conjunto, nos permiten tomar decisiones informadas.
 
