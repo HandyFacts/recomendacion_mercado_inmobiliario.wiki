@@ -1,8 +1,8 @@
-# Estructura General
-
 [¡Bienvenido a la Wiki del Proyecto! ](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki)
 
-## Data Engineer
+# 1. Marco inicial
+
+# 2. Data Engineer
 
 - [Stack tecnológico](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-tecnol%C3%B3gico-Data-Engineering)
 
@@ -12,7 +12,7 @@
     - [Google Cloud Funtions](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-tecnol%C3%B3gico-Data-Engineering#google-cloud-functions)
     - [Google Cloud scheduler](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-tecnol%C3%B3gico-Data-Engineering#google-cloud-scheduler) 
 
-## Data Scientist
+# 3. Data Scientist
 
 - [Stack tecnologico](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-tecnol%C3%B3gico-equipo--Data-Science)
 
@@ -22,7 +22,7 @@
     - [Manipulación de Datos y Visualización](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-tecnol%C3%B3gico-equipo--Data-Science#manipulaci%C3%B3n-de-datos-y-visualizaci%C3%B3n)
     - [Otras Tecnologías](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-tecnol%C3%B3gico-equipo--Data-Science#otras-tecnolog%C3%ADas)
 
-## Data Analyst
+# 4. Data Analyst
 
 - [Stack Tecnológico](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-Tecnol%C3%B3gico--Data-Analyst)
 
@@ -33,7 +33,7 @@
     - [Comunicación en Equipo - Slack](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-Tecnol%C3%B3gico--Data-Analyst#comunicaci%C3%B3n-en-equipo---slack)
     - [Videoconferencias - Google Meet](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-Tecnol%C3%B3gico--Data-Analyst#videoconferencias---google-meet)
 
-## Conceptos generales
+# 5. Conceptos generales
 
 - [Qué es un marco de trabajo?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Marco-de-trabajo)
 
