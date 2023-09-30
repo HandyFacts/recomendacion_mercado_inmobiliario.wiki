@@ -35,16 +35,16 @@
 
 ## Generalidades
 
-- [Qué es un marco de trabajo?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Marco-de-trabajo) (Issue #6)
+- [Qué es un marco de trabajo?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Marco-de-trabajo)
 
-- [Qué es SCRUM?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Marco-de-trabajo-SCRUM) (Issue #6)
+- [Qué es SCRUM?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Marco-de-trabajo-SCRUM)
 
-- [Qué es una recesión económica?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Recesi%C3%B3n-econ%C3%B3mica) (Issue #5) 
+- [Qué es una recesión económica?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Recesi%C3%B3n-econ%C3%B3mica)
 
-- [Qué es un stack tecnológico?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-Tecnol%C3%B3gico) (Issue #14) 
+- [Qué es un stack tecnológico?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Stack-Tecnol%C3%B3gico)
 
-- [Responsabilidades del equipo de Data dentro de un proyecto](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Responsabilidades-del-equipo-de-Data) (Issue #3) 
+- [Responsabilidades del equipo de Data dentro de un proyecto](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Responsabilidades-del-equipo-de-Data)
 
-- [Alcance del proyecto](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Alcance-del-proyecto) (Issue #5)
+- [Alcance del proyecto](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Alcance-del-proyecto)
 
 - [Analisis Exploratorio de Datos EDA](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Proceso-de-EDA)
