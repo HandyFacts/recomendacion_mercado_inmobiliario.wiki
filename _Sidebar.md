@@ -1,7 +1,20 @@
 [¡Bienvenido a la Wiki del Proyecto! ](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki)
 
 # 1. Marco inicial
-prueba
+- [Product Backlog](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog)
+  - [Tabla de contenidos](#tabla-de-contenidos)
+  - [Contexto](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#1-contexto)
+  - [Propuesta](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#2-propuesta)
+  - [Objetivos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#3-objetivos)
+    - [Objetivo General](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#31-objetivo-general)
+    - [Objetivos específicos](#32-objetivos-específicos)
+  - [Alcance](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#4-alcance)
+    - [Entregables](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#41-entregables)
+    - [Características de los entregables](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#42-características-de-los-entregables)
+    - [Criterios de aceptación](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#43-criterios-de-aceptación)
+    - [Restricciones](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#44-restricciones)
+    - [Supuestos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#45-supuestos)
+  - [Indicadores de rendimiento (KPI's)](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#5-indicadores-de-rendimiento-kpis)
 
 # 2. Data Engineer
 
