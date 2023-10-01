@@ -13,13 +13,18 @@
 
 # 1. Creación de Wikis
 
-El nombre de cada página en las wikis tendrá como prefijo el número de la categoría a la que corresponda de la siguiente manera.
-Ej:
-  - **1** = Marco Inicial
-  - **2** = Data Engineering
-  - **3** = Data Science
-  - **4** = Data Analysis
-  - **5** = Conceptos Generales
+El nombre de cada página en las wikis:
+  - Debe tener como prefijo el número de la categoría a la que corresponda de la siguiente manera.
+  Ej:
+    - **1** = Marco Inicial
+    - **2** = Data Engineering
+    - **3** = Data Science
+    - **4** = Data Analysis
+    - **5** = Conceptos Generales
+  
+  - Se debe escribir todo en minúscula
+  - No debe terminar en punto o puntos supensivos
+  - No deberá tener tíldes
 
 ---
 
