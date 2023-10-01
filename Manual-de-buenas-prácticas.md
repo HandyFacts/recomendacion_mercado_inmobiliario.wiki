@@ -1,40 +1,62 @@
-# Nomenclatura
+# Tabla de contenido
+
+- [Tabla de contenido](#tabla-de-contenido)
+- [1. Creación de Wikis](#1-creación-de-wikis)
+- [2. Nomenclatura para nombres](#2-nomenclatura-para-nombres)
+- [3. Creación y asignación de ramas](#3-creación-y-asignación-de-ramas)
+- [4. Creación de commits](#4-creación-de-commits)
+- [5. Creación de pull request](#5-creación-de-pull-request)
+  - [5.1. De la rama personal a la rama del equipo](#51-de-la-rama-personal-a-la-rama-del-equipo)
+  - [5.2. De la rama del equipo a la rama principal](#52-de-la-rama-del-equipo-a-la-rama-principal)
+
+---
+
+# 1. Creación de Wikis
+
+El nombre de cada página en las wikis tendrá como prefijo el número de la categoría a la que corresponda de la siguiente manera.
+Ej:
+  - **1** = Marco Inicial
+  - **2** = Data Engineering
+  - **3** = Data Science
+  - **4** = Data Analysis
+  - **5** = Conceptos Generales
+
+---
+
+# 2. Nomenclatura para nombres
 
 - Nombres de archivo: snake case
 - Nomenclatura de variables: snake case
 - Nombre de carpetas o directorios: snake case
 - Nombre de ramas del proyecto: snake case
 
-**NOTA**:<br>
-Snake Case: nombres descriptivos en minúscula separando las palabras con guion bajo "_".
-<br>
-<br>
+**NOTA**: Snake Case: nombres descriptivos en minúscula separando las palabras con guion bajo "_".
 
-# Convenciones
+---
 
-## Creación y asignación de ramas
+# 3. Creación y asignación de ramas
 
-- Clasificación por ramas principales:
+Clasificación por ramas principales:
   - **main**: principal del proyecto
   - **bugfix**: correccion de errores
   - **dev**: rama de desarrollo por cada area (develop)
   <br>
 
-- Clasificación por áreas:
+Clasificación por áreas:
   - **eng**: rama de desarrollo para el equipo de data engineering
   - **sci**: rama de desarrollo para el equipo de data science
   - **ana**: rama de desarrollo para el equipo de data analysis
   <br>
 
-- Clasificación por integrantes:
+Clasificación por integrantes:
   - **yuli**: rama dentro del equipo de data engineering
   - **bere**: rama dentro del equipo de data science
   - **adrian**: rama dentro del equipo de data science
   - **lucas**: rama dentro del equipo de data engineering
-  - **ivan**:** rama dentro del equipo de data analysis
+  - **ivan**: rama dentro del equipo de data analysis
   <br>
 
-- Ramas permanentes del proyecto:
+Ramas permanentes del proyecto:
   - **main**: rama protegida de eliminación y de cambios
   - **bugfix**: rama protegida de eliminación y de cambios
   - **dev_eng**: rama protegida de eliminación y de cambios
@@ -45,16 +67,17 @@ Snake Case: nombres descriptivos en minúscula separando las palabras con guion 
   - **dev_sci_adrian**: rama protegida de eliminación
   - **dev_ana**: rama protegida de eliminación y de cambios
   - **dev_ana_ivan**: rama protegida de eliminación
-  <br>
 
-## Reglas para asignar commits
+---
+
+# 4. Creación de commits
 
 - Cada cambio debe ser independiente y debe estar asociado a un commit único.
 - No separar un mismo cambio en varios commits.
 - Cada commit debe hacer referencia a un issue previamente creado y discutido.
 <br>
 
-Titulo:
+**Titulo**:
 - Indica la acción del commit (máximo 50 caracteres)
 - Inicia con un verbo en tiempo presente y la primera letra en minúscula
 - No finalizar el título con punto final ni puntos suspensivos
@@ -62,46 +85,47 @@ Titulo:
 - Lleva un prefijo que describe el tipo de commit.
 <br>
 
-Prefijos del título (tipos de commit)
+**Prefijos del título**:
+Define los tipos de commit
 - **feat**: agrega nuevas caracteristicas 
 - **release**: elimina características
 - **fix**: corrige errores 
 - **docs**: ajusta la documentación
 - **perf**: mejora el rendimiento
-- **refactor**: modifica el codigo. ej: cambio de nombre de variables o funciones)
+- **refactor**: modifica el codigo. ej: cambio de nombre de variables o funciones
 - **style**: cambia el formato del código (tabulaciones, espacions, etc; no afecta significado del codigo)
 - **test**: agrega pruebas adicionales o corrige pruebas existentes> 
 <br>
 
-Cuerpo:
+**Cuerpo**:
 - El mensaje debe llevar todo el contexto y la descripción necesaria (máximo 150 caracteres)
 - El footer: debe incluir el issue al que hace referencia. Ejemplo: Issue #1
 <br>
 
-Ejemplo de estructura:
+**Ejemplo de estructura**:
 > `<tipo>: <titulo descriptivo del commit>`
 > 
 > `[cuerpo del mensaje]`
 >
 > `[footer(s)]`
 
-<br>
+---
 
-## Reglas para los pull request
+# 5. Creación de pull request
 
-### De la rama personal a la rama del equipo
+## 5.1. De la rama personal a la rama del equipo
 
 - Cada PR debe resolver una única cosa y estar asociado a un único commit realizado en la rama.<br>
-- Titulo del PR: el título del commit asociado.<br>
-- Cuerpo del PR: el cuerpo del commit asociado.<br>
+- **Titulo del PR**: el título del commit asociado.<br>
+- **Cuerpo del PR**: el cuerpo del commit asociado.<br>
 - Después de crearlo completar los campos:
-  - Reviewers: debe ser otro compañero de área.
-  - Assignees: asignarse uno mismo.
+  - **Reviewers**: debe ser otro compañero de área.
+  - **Assignees**: asignarse uno mismo.
 
-### De la rama del equipo a la rama principal
+## 5.2. De la rama del equipo a la rama principal
 
-- Titulo del PR: <rama_principal> from <rama_equipo>.<br>
-- Cuerpo del PR: Resumen del desarrollo implementado desde el PR anterior.<br>
+- **Titulo del PR**: <rama_principal> from <rama_equipo>.<br>
+- **Cuerpo del PR**: Resumen del desarrollo implementado desde el PR anterior.<br>
 - Después de crearlo completar los campos:
-  - Reviewers: debe ser un compañero de otra área.
-  - Assignees: debe ser los miembros del mismo equipo.
+  - **Reviewers**: debe ser un compañero de otra área.
+  - **Assignees**: debe ser los miembros del mismo equipo.
