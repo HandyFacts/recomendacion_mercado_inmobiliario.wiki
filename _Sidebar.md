@@ -68,8 +68,9 @@
 
 # 5. Conceptos generales
 
-- [Qué es una metodología de trabajo?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-metodologia-de-trabajo)
-- [Qué es SCRUM?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-metodologia-scrum)
-- [Qué es un stack tecnológico?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-stack-tecnologico)
-- [Cómo se define el alcance de un proyecto?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-alcance-del-proyecto)
-- [Qué es y cómo hacer un Analisis Exploratorio de Datos (EDA)?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-proceso-de-eda)
+- [Tabla de contenidos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#tabla-de-contenidos)
+- [1. Qué es una metodología de trabajo?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#1-qué-es-una-metodología-de-trabajo)
+- [2. Qué es Scrum?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#2-qué-es-scrum)
+- [3. Qué es un stack tecnológico?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#3-qué-es-un-stack-tecnológico)
+- [4. Cómo se define el alcance del proyecto?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#4-cómo-se-define-el-alcance-del-proyecto)
+- [5. En qué consiste un Analisis Exploratorio de Datos (EDA)](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#5-en-qué-consiste-un-analisis-exploratorio-de-datos-eda)
