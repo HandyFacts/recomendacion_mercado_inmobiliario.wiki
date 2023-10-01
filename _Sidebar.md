@@ -35,6 +35,6 @@ prueba
 - [Qué es un marco de trabajo?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Conceptos-marco-de-trabajo)
 - [Qué es SCRUM?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Marco-de-trabajo-SCRUM)
 - [Qué es un stack tecnológico?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Conceptos-Stack-Tecnol%C3%B3gico)
-- [Cúales don las responsabilidades del equipo de Data dentro de un proyecto?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Conceptos-responsabilidades-del-equipo-de-Data)
+- [Cúales don las responsabilidades del equipo de Data dentro de un proyecto?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Conceptos-responsabilidades-equipo-data)
 - [Cómo se define el alcance de un proyecto?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Conceptos-alcance-del-proyecto)
 - [Qué es y cómo hacer un Analisis Exploratorio de Datos (EDA)?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Conceptos-proceso-de-EDA)

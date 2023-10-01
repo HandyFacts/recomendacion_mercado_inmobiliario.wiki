@@ -1,4 +1,4 @@
-# Alcance del proyecto `recomendacion mercado inmobiliario`
+# Alcance del proyecto
 
 El alcance de un proyecto se refiere a la descripción detallada de los objetivos, entregables, actividades, límites y requisitos que definen qué se incluirá y qué no se incluirá en el proyecto. Definir el alcance de un proyecto es un paso fundamental en la gestión de proyectos, ya que establece las bases para la planificación, ejecución y control del proyecto. Aquí te explico cómo definir el alcance de un proyecto:
 
