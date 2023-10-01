@@ -17,7 +17,7 @@
 <details>
 <summary>Product Backlog 👇</summary>
 
-  - [Tabla de contenidos](#tabla-de-contenidos)
+  - [Tabla de contenidos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#tabla-de-contenidos)
   - [1. Contexto](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#1-contexto)
   - [2. Propuesta](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#2-propuesta)
   - [3. Objetivos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#3-objetivos)
@@ -35,7 +35,7 @@
 <details>
 <summary>Manual de buenas prácticas 👇</summary>
 
-  - [Tabla de contenido](#tabla-de-contenido)
+  - [Tabla de contenido](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-manual-de-buenas-practicas#tabla-de-contenido)
   - [1. Creación de Wikis](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-manual-de-buenas-practicas#1-creación-de-wikis)
   - [2. Nomenclatura para nombres](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-manual-de-buenas-practicas#2-nomenclatura-para-nombres)
   - [3. Creación y asignación de ramas](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-manual-de-buenas-practicas#3-creación-y-asignación-de-ramas)
@@ -44,7 +44,6 @@
     - [5.1. De la rama personal a la rama del equipo](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-manual-de-buenas-practicas#51-de-la-rama-personal-a-la-rama-del-equipo)
     - [5.2. De la rama del equipo a la rama principal](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-manual-de-buenas-practicas#52-de-la-rama-del-equipo-a-la-rama-principal)
 </details>
-
 
 # 2. Data Engineer
 
