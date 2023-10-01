@@ -1,29 +1,47 @@
-## Scrum aplicado al proyecto
+# 1. Tabla de contenido
+- [1. Tabla de contenido](#1-tabla-de-contenido)
+- [2. Conceptos asociados](#2-conceptos-asociados)
+- [3. Team Developer](#3-team-developer)
+- [4. Responsabilidades](#4-responsabilidades)
+  - [4.1. Equipo de Data Engineering](#41-equipo-de-data-engineering)
+  - [4.2. Equipo de Data Science](#42-equipo-de-data-science)
+  - [4.3. Equipo de Data Analysis](#43-equipo-de-data-analysis)
+
+
+# 2. Conceptos asociados
+El proyecto se desarrollará bajo una metodología de trabajo SCRUM
 
 - **Product Owner**: Carolina Villarraga Morales
 - **Scrum Master**: Andrés Laurizi
-- **Sprint Planning Meet**: Lunes
-- **Daily Scrum**: L-V: 11am.
-- **Sprint Review**: Viernes (DEMO)
-- **Sprint Responsive**: Viernes.
+- **Sprint Planning Meet**: El día viernes en la tarde el "team developer" se reúne para revisar el cronograma del Sprint de la siguiente semana
+- **Daily Scrum**: Lunes a Viernes: 11am. Reunion del "team developer" con el "scrum master" para revisar objetivos diarios
+- **Sprint Review**: Día viernes 11am. Se reúne el "team developer" con la "product owner" y el "scrum master" para presentar el avance del producto en una DEMO.
+- **Sprint Responsive**: Día viernes. Se reúne el "scrum master" con el "team developer" para analizar y proponer en equipo mejoras de trabajo para futuros sprint.
+- **Product Backlog**: Se definde dentro de una wiki con este nombre la cuál contiene los siguientes aspectos para el proyecto:
+  - Contexto
+  - Propuesta
+  - Objetivos
+  - Alcance
+  - KPIs
+<br>
 
+# 3. Team Developer
 
-## Team Developer
+| **DEVELOPER**          | **ROL**        | **USUARIO GITHUB** | **LINK GITHUB**                    | **EMAIL**                        |
+| ---------------------- | -------------- | ------------------ | ---------------------------------- | -------------------------------- |
+| Yulied Parco Benavides | Data Engineer  | Yuliedpardo        | https://github.com/Yuliedpardo     | yuliedpro1993@gmail.com          |
+| Lucas Silva Gomez      | Data Engineer  | LucasAugusto-py    | https://github.com/LucasAugusto-py | lucasaugustosilvagomez@gmail.com |
+| Berenisse de la cruz   | Data Scientist | bere44             | https://github.com/bere44          | berenissedelacruz@gmail.com      |
+| Adrian Leon Garcia     | Data Scientist | Aalg26             | https://github.com/Aalg26          | adrian2012011@gmail.com          |
+| Iván Rojas Gallego     | Data Analyst   | idaroga            | https://github.com/idaroga         | idaroga@gmail.com                |
 
-| **DEVELOPER** | **ROL** | **USUARIO GITHUB** | **LINK GITHUB** |**EMAIL** | 
-|--------|--------|--------|--------|--------|
-| Yulied Parco Benavides | Data Engineer | Yuliedpardo | https://github.com/Yuliedpardo | yuliedpro1993@gmail.com |
-| Lucas Silva Gomez | Data Engineer | LucasAugusto-py | https://github.com/LucasAugusto-py | lucasaugustosilvagomez@gmail.com |
-| Berenisse de la cruz | Data Scientist | bere44 | https://github.com/bere44 | berenissedelacruz@gmail.com |
-| Adrian Leon Garcia | Data Scientist | Aalg26 | https://github.com/Aalg26 | adrian2012011@gmail.com |
-| Iván Rojas Gallego | Data Analyst | idaroga | https://github.com/idaroga | idaroga@gmail.com |
+<br>
 
-
-## Responsabilidades del equipo de desarrollo
+# 4. Responsabilidades
 
 Dentro de un proyecto de datos, los equipos de Data Engineering, Data Science y Data Analysis tienen responsabilidades específicas que contribuyen al éxito del proyecto. Aquí se describen las responsabilidades típicas de cada equipo:
 
-### **Equipo de Data Engineering:**
+## 4.1. Equipo de Data Engineering
 
 1. **Adquisición de Datos**: Recolectar y extraer datos de diversas fuentes, como bases de datos, APIs, archivos, registros de eventos, etc.
 
@@ -38,7 +56,7 @@ Dentro de un proyecto de datos, los equipos de Data Engineering, Data Science y 
 6. **Automatización**: Crear flujos de trabajo automatizados para la ingestión, transformación y carga de datos.
 
 
-### **Equipo de Data Science:**
+## 4.2. Equipo de Data Science
 
 1. **Análisis de Datos**: Realizar análisis exploratorios de datos (EDA) para comprender el conjunto de datos y extraer información relevante.
 
@@ -51,7 +69,7 @@ Dentro de un proyecto de datos, los equipos de Data Engineering, Data Science y 
 5. **Comunicación de Resultados**: Comunicar hallazgos y resultados de manera efectiva a los equipos técnicos y no técnicos a través de visualizaciones y presentaciones.
 
 
-### **Equipo de Data Analysis:**
+## 4.3. Equipo de Data Analysis
 
 1. **Análisis de Datos**: Realizar análisis detallados de datos para responder preguntas específicas y proporcionar información que respalde la toma de decisiones.
 
@@ -63,4 +81,4 @@ Dentro de un proyecto de datos, los equipos de Data Engineering, Data Science y 
 
 5. **Identificación de Tendencias y Patrones**: Identificar tendencias, patrones y oportunidades en los datos que puedan beneficiar a la empresa.
 
-Es importante destacar que en muchos proyectos de datos, existe una colaboración cercana entre estos equipos, y sus responsabilidades pueden superponerse en ciertas áreas. La colaboración efectiva y la comunicación entre los equipos son clave para lograr los objetivos del proyecto de manera eficiente. Además, las responsabilidades pueden variar según la estructura de la organización y la naturaleza específica del proyecto de datos.
+Es importante destacar que en este proyecto existe una colaboración cercana entre estos equipos y sus responsabilidades pueden superponerse en ciertas áreas.
