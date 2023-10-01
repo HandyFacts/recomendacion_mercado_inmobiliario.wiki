@@ -10,7 +10,6 @@
     - [3.1. Equipo de Data Engineering](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-metodologia-del-proyecto#31-equipo-de-data-engineering)
     - [3.2. Equipo de Data Science](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-metodologia-del-proyecto#32-equipo-de-data-science)
     - [3.3. Equipo de Data Analysis](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-metodologia-del-proyecto#33-equipo-de-data-analysis)
-    <br>
 
 - [Product Backlog](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog)
   - [Tabla de contenidos](#tabla-de-contenidos)
@@ -26,7 +25,6 @@
     - [4.4. Restricciones](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#44-restricciones)
     - [4.5. Supuestos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#45-supuestos)
   - [5. Indicadores de rendimiento (KPI's)](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#5-indicadores-de-rendimiento-kpis)
-    <br>
 
 - [Manual de buenas prácticas](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-manual-de-buenas-practicas)
   - [Tabla de contenido](#tabla-de-contenido)
