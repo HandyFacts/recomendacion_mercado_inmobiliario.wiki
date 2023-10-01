@@ -1,14 +1,15 @@
-# 1. Tabla de contenido
-- [1. Tabla de contenido](#1-tabla-de-contenido)
-- [2. Conceptos asociados](#2-conceptos-asociados)
-- [3. Team Developer](#3-team-developer)
-- [4. Responsabilidades](#4-responsabilidades)
-  - [4.1. Equipo de Data Engineering](#41-equipo-de-data-engineering)
-  - [4.2. Equipo de Data Science](#42-equipo-de-data-science)
-  - [4.3. Equipo de Data Analysis](#43-equipo-de-data-analysis)
+# Tabla de contenido
+
+- [Tabla de contenido](#tabla-de-contenido)
+- [1. Conceptos asociados](#1-conceptos-asociados)
+- [2. Team Developer](#2-team-developer)
+- [3. Responsabilidades](#3-responsabilidades)
+  - [3.1. Equipo de Data Engineering](#31-equipo-de-data-engineering)
+  - [3.2. Equipo de Data Science](#32-equipo-de-data-science)
+  - [3.3. Equipo de Data Analysis](#33-equipo-de-data-analysis)
 
 
-# 2. Conceptos asociados
+# 1. Conceptos asociados
 El proyecto se desarrollará bajo una metodología de trabajo SCRUM
 
 - **Product Owner**: Carolina Villarraga Morales
@@ -25,7 +26,7 @@ El proyecto se desarrollará bajo una metodología de trabajo SCRUM
   - KPIs
 <br>
 
-# 3. Team Developer
+# 2. Team Developer
 
 | **DEVELOPER**          | **ROL**        | **USUARIO GITHUB** | **LINK GITHUB**                    | **EMAIL**                        |
 | ---------------------- | -------------- | ------------------ | ---------------------------------- | -------------------------------- |
@@ -37,11 +38,11 @@ El proyecto se desarrollará bajo una metodología de trabajo SCRUM
 
 <br>
 
-# 4. Responsabilidades
+# 3. Responsabilidades
 
 Dentro de un proyecto de datos, los equipos de Data Engineering, Data Science y Data Analysis tienen responsabilidades específicas que contribuyen al éxito del proyecto. Aquí se describen las responsabilidades típicas de cada equipo:
 
-## 4.1. Equipo de Data Engineering
+## 3.1. Equipo de Data Engineering
 
 1. **Adquisición de Datos**: Recolectar y extraer datos de diversas fuentes, como bases de datos, APIs, archivos, registros de eventos, etc.
 
@@ -56,7 +57,7 @@ Dentro de un proyecto de datos, los equipos de Data Engineering, Data Science y 
 6. **Automatización**: Crear flujos de trabajo automatizados para la ingestión, transformación y carga de datos.
 
 
-## 4.2. Equipo de Data Science
+## 3.2. Equipo de Data Science
 
 1. **Análisis de Datos**: Realizar análisis exploratorios de datos (EDA) para comprender el conjunto de datos y extraer información relevante.
 
@@ -69,7 +70,7 @@ Dentro de un proyecto de datos, los equipos de Data Engineering, Data Science y 
 5. **Comunicación de Resultados**: Comunicar hallazgos y resultados de manera efectiva a los equipos técnicos y no técnicos a través de visualizaciones y presentaciones.
 
 
-## 4.3. Equipo de Data Analysis
+## 3.3. Equipo de Data Analysis
 
 1. **Análisis de Datos**: Realizar análisis detallados de datos para responder preguntas específicas y proporcionar información que respalde la toma de decisiones.
 
