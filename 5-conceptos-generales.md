@@ -1,0 +1,233 @@
+# Tabla de contenidos
+
+- [Tabla de contenidos](#tabla-de-contenidos)
+- [1. Qué es una metodología de trabajo?](#1-qué-es-una-metodología-de-trabajo)
+- [2. Qué es Scrum?](#2-qué-es-scrum)
+- [3. Qué es un stack tecnológico?](#3-qué-es-un-stack-tecnológico)
+- [4. Cómo se define el alcance del proyecto?](#4-cómo-se-define-el-alcance-del-proyecto)
+- [5. En qué consiste un Analisis Exploratorio de Datos (EDA)](#5-en-qué-consiste-un-analisis-exploratorio-de-datos-eda)
+
+
+# 1. Qué es una metodología de trabajo?
+
+Una metodología de trabajo para un proyecto es un conjunto de procesos, técnicas, herramientas y directrices organizadas de manera sistemática y estructurada que se utilizan para planificar, ejecutar y controlar un proyecto desde su inicio hasta su conclusión. Estas metodologías están diseñadas para ayudar a los equipos a lograr los objetivos del proyecto de manera eficiente y efectiva, minimizando los riesgos y optimizando el uso de los recursos disponibles.
+
+Las metodologías de trabajo para proyectos son esenciales para proporcionar una estructura y un enfoque coherentes en todas las etapas del proyecto. Algunas de las metodologías de trabajo más comunes incluyen:
+
+1. **Metodología de Desarrollo de Proyectos (PMBOK):**
+   Basada en el Project Management Institute (PMI), esta metodología se centra en la gestión de proyectos y se utiliza ampliamente en áreas como la construcción, la tecnología de la información, la ingeniería y muchos otros sectores.
+   <br>
+
+2. **Metodología Ágil:**
+   Incluye varios marcos de trabajo ágiles, como Scrum, Kanban y Extreme Programming (XP). Estas metodologías se centran en la adaptabilidad, la colaboración y la entrega iterativa de productos o servicios de alta calidad.
+   <br>
+
+3. **Metodología Waterfall (Cascada):**
+   Este enfoque tradicional implica un flujo secuencial de actividades, donde cada etapa del proyecto debe completarse antes de pasar a la siguiente. Es comúnmente utilizado en proyectos con requisitos bien definidos y cambios mínimos esperados.
+   <br>
+
+
+4. **Metodología Lean:**
+   Se basa en los principios de Lean Manufacturing y se centra en eliminar el desperdicio, optimizar los procesos y mejorar continuamente la eficiencia.
+   <br>
+
+5. **Metodología PRINCE2:**
+   Este marco de trabajo se centra en la gestión de proyectos, la planificación y el control, y es ampliamente utilizado en el Reino Unido y en otros lugares.
+   <br>
+
+6. **Metodología Six Sigma:**
+   Se enfoca en la mejora de la calidad y la reducción de defectos en procesos y productos.
+   <br>
+
+7. **Metodología Design Thinking:**
+   Se utiliza en proyectos de diseño y desarrollo de productos y servicios, y se centra en la empatía con el usuario, la colaboración y la iteración.
+   <br>
+
+8. **Metodología RAD (Desarrollo Rápido de Aplicaciones):**
+   Se utiliza para proyectos de desarrollo de software y se enfoca en la entrega rápida de prototipos y versiones funcionales.
+   <br>
+
+Cada metodología tiene sus propias ventajas y desafíos, y la elección de la metodología adecuada depende de factores como el tipo de proyecto, los requisitos del cliente, la cultura organizativa y la disponibilidad de recursos. Además, algunas organizaciones pueden optar por personalizar o combinar elementos de varias metodologías para adaptarse a sus necesidades específicas. Lo más importante es que una metodología de trabajo para proyectos proporciona una guía sólida para llevar a cabo un proyecto de manera exitosa y eficiente.
+
+---
+
+# 2. Qué es Scrum?
+
+Scrum es un marco de trabajo ágil ampliamente utilizado en la gestión de proyectos, especialmente en el desarrollo de software. Fue creado originalmente para mejorar la eficiencia y la flexibilidad en equipos de desarrollo de software, pero su enfoque en la colaboración, la adaptabilidad y la entrega de valor rápidamente ha llevado a su adopción en una variedad de industrias y tipos de proyectos.
+
+Aquí hay algunos conceptos clave relacionados con Scrum:
+
+1. **Roles**:
+    Scrum define varios roles, incluyendo el Scrum Master (responsable de asegurar que el equipo siga las prácticas de Scrum), el Product Owner (responsable de definir y priorizar el trabajo del equipo) y el Equipo de Desarrollo (encargado de entregar el trabajo).
+    <br>
+
+2. **Eventos**
+   Scrum incluye varios eventos regulares, como la Reunión de Planificación del Sprint (donde se planifica el trabajo para el próximo período de tiempo llamado Sprint), la Reunión Diaria de Scrum (una breve reunión diaria para sincronizar el trabajo), la Revisión del Sprint (una demostración de lo que se ha completado) y la Retrospectiva del Sprint (una reflexión sobre cómo mejorar).
+   <br>
+
+3. **Artefactos**
+   Scrum utiliza artefactos, como el Backlog del Producto (una lista de todo el trabajo pendiente), el Backlog del Sprint (una selección de elementos del Backlog del Producto para trabajar en el Sprint actual) y el Incremento (la versión funcional del producto al final de cada Sprint).
+   <br>
+
+4. **Sprints**
+   Un Sprint es un período de tiempo fijo, generalmente de 2 a 4 semanas, durante el cual el equipo de desarrollo trabaja en la entrega de un conjunto de elementos del Backlog del Sprint.
+   <br>
+
+5. **Transparencia**
+   Scrum promueve la transparencia en todos los aspectos del proyecto. Esto incluye la visibilidad del trabajo en curso, el progreso y los obstáculos que enfrenta el equipo.
+   <br>
+
+6. **Inspección y Adaptación**
+   Scrum se basa en la idea de que el equipo debe inspeccionar continuamente su trabajo y adaptarlo según sea necesario para mejorar la calidad y la entrega de valor.
+   <br>
+
+El objetivo principal de Scrum es permitir la entrega de valor de manera más rápida y efectiva, fomentando la colaboración, la comunicación y la adaptación constante en el equipo de desarrollo. A lo largo del tiempo, Scrum se ha convertido en uno de los marcos de trabajo ágiles más populares y se ha adaptado para su uso en una variedad de contextos más allá del desarrollo de software.
+<br>
+
+![Metodología Scrum](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/assets/128756948/26c16303-0f18-4f0d-a7fa-5a77e66d5a0a)
+
+---
+
+# 3. Qué es un stack tecnológico?
+
+Un stack tecnológico, en el contexto del análisis, ciencia e ingeniería de datos, se refiere a un conjunto de herramientas, tecnologías y plataformas que se utilizan de manera conjunta para realizar diversas tareas relacionadas con el procesamiento, almacenamiento, análisis y visualización de datos. Estas herramientas se organizan en capas o componentes que trabajan juntos para abordar los desafíos específicos de gestionar y analizar datos de manera eficiente y efectiva.
+
+El objetivo de un stack tecnológico en el área de análisis, ciencia e ingeniería de datos es proporcionar una infraestructura sólida y coherente para la adquisición, limpieza, transformación, análisis y visualización de datos. Un stack tecnológico típico en este campo puede incluir componentes como:
+
+1. **Bases de Datos**
+   Para almacenar y gestionar grandes volúmenes de datos. Ejemplos incluyen bases de datos relacionales (como MySQL o PostgreSQL), bases de datos NoSQL (como MongoDB o Cassandra), y sistemas de almacenamiento de datos en la nube (como Amazon Redshift o Google BigQuery).
+   <br>
+
+2. **Herramientas de Extracción y Transformación de Datos (ETL)**
+   Para recopilar, limpiar y transformar datos de diversas fuentes. Ejemplos incluyen Apache NiFi, Apache Kafka y herramientas de transformación como Apache Spark.
+   <br>
+
+3. **Lenguajes de Programación**
+   Para escribir código personalizado y realizar análisis avanzados. Lenguajes comunes en este campo incluyen Python y R.
+   <br>
+
+4. **Librerías y Frameworks**
+   Para realizar análisis de datos y machine learning. Ejemplos incluyen pandas y scikit-learn en Python, y TensorFlow o PyTorch para machine learning.
+   <br>
+
+5. **Herramientas de Visualización de Datos**
+   Para crear gráficos y visualizaciones que ayuden a comprender los datos. Ejemplos incluyen Tableau, Power BI y Matplotlib.
+   <br>
+
+6. **Plataformas de Cloud**
+   Para alojar y escalar aplicaciones y sistemas relacionados con datos en la nube. Ejemplos incluyen AWS, Microsoft Azure y Google Cloud Platform.
+   <br>
+
+7. **Contenedores y Orquestación**
+   Para implementar y gestionar aplicaciones y servicios de forma escalable y confiable. Ejemplos incluyen Docker y Kubernetes.
+   <br>
+
+8. **Bibliotecas de Análisis de Datos**
+   Para realizar tareas específicas de análisis, como análisis estadístico, procesamiento de lenguaje natural (NLP) o análisis de series temporales.
+   <br>
+
+El stack tecnológico puede variar según las necesidades específicas de una empresa u organización y el tipo de proyectos que se estén llevando a cabo. La elección de las herramientas y tecnologías en un stack tecnológico debe estar alineada con los objetivos y los recursos disponibles para garantizar un flujo eficiente de trabajo en el análisis, la ciencia y la ingeniería de datos.
+
+---
+
+# 4. Cómo se define el alcance del proyecto?
+
+El alcance de un proyecto se refiere a la descripción detallada de los objetivos, entregables, actividades, límites y requisitos que definen qué se incluirá y qué no se incluirá en el proyecto. Definir el alcance de un proyecto es un paso fundamental en la gestión de proyectos, ya que establece las bases para la planificación, ejecución y control del proyecto. Aquí te explico cómo definir el alcance de un proyecto:
+
+1. **Establece los Objetivos del Proyecto:**
+   Comienza por comprender los objetivos globales del proyecto. ¿Qué se espera lograr con este proyecto? ¿Cuál es su propósito y beneficio principal?
+   <br>
+
+2. **Identifica los Entregables:**
+   Determina los productos, resultados o entregables específicos que se deben crear o alcanzar como parte del proyecto. Los entregables son elementos tangibles que resultan del proyecto, como un producto, un informe, una aplicación, etc.
+   <br>
+
+3. **Define las Actividades Necesarias:**
+   Enumera las actividades y tareas que deben llevarse a cabo para producir los entregables. Esto implica descomponer el proyecto en tareas más pequeñas y manejables.
+   <br>
+
+4. **Establece los Requisitos:**
+   Identifica los requisitos funcionales y no funcionales que deben cumplirse para satisfacer los objetivos del proyecto. Estos pueden incluir especificaciones técnicas, características necesarias, limitaciones, etc.
+   <br>
+
+5. **Determina los Límites del Proyecto:**
+   Especifica lo que NO está incluido en el proyecto. Esto ayuda a evitar la expansión no controlada del alcance y garantiza que el equipo se enfoque en lo esencial.
+   <br>
+
+6. **Define los Criterios de Aceptación:**
+   Establece los criterios claros que se utilizarán para evaluar si los entregables y el proyecto en su conjunto se consideran exitosos.
+   <br>
+
+7. **Involucra a las Partes Interesadas:**
+   Trabaja de cerca con las partes interesadas clave, como el cliente, los usuarios finales y el equipo del proyecto, para comprender sus expectativas y requerimientos.
+   <br>
+
+8. **Documenta el Alcance:**
+   Registra todas las definiciones de alcance en un documento formal, como una declaración de alcance del proyecto. Asegúrate de que este documento sea claro, completo y comprensible para todas las partes involucradas.
+   <br>
+
+9. **Obtén Aprobación:**
+   Presenta la declaración de alcance a las partes interesadas para su revisión y aprobación. Esto garantiza que todos estén de acuerdo en lo que se incluye y lo que no se incluye en el proyecto.
+   <br>
+
+10. **Gestionar Cambios de Alcance:**
+   A medida que el proyecto avanza, es importante establecer un proceso para gestionar los cambios en el alcance. Cualquier cambio debe evaluarse en términos de su impacto en los objetivos y entregables del proyecto y aprobarse o rechazarse de manera controlada.
+   <br>
+
+La definición precisa del alcance es esencial para evitar la "deriva de alcance" (scope creep), que es cuando un proyecto se expande más allá de sus límites originalmente definidos, lo que puede llevar a retrasos y costos adicionales. Una gestión efectiva del alcance es clave para el éxito de cualquier proyecto.
+
+---
+
+# 5. En qué consiste un Analisis Exploratorio de Datos (EDA)
+
+El Análisis Exploratorio de Datos (EDA, por sus siglas en inglés) es un paso fundamental en cualquier proyecto de Ciencia de Datos o Análisis de Datos. Su objetivo principal es comprender y familiarizarse con los datos antes de realizar análisis más avanzados. Aquí te indico cómo llevar a cabo un proceso de EDA:
+
+1. **Recopilación de Datos:** 
+   Reúne todos los datos relevantes para tu proyecto desde múltiples fuentes, como bases de datos, archivos CSV, APIs, registros de eventos, etc.
+   <br>
+
+2. **Exploración Inicial:**
+   Comienza con una visión general de los datos. Examina las primeras filas y columnas para comprender la estructura básica del conjunto de datos.
+   <br>
+
+3. **Descripción de Datos Básicos:**
+   Calcula estadísticas descriptivas básicas para cada variable, como la media, la mediana, la desviación estándar y los valores mínimos y máximos.
+   <br>
+
+4. **Visualización de Datos:**
+   Crea gráficos y visualizaciones para explorar la distribución de los datos. Algunas visualizaciones útiles incluyen histogramas, diagramas de dispersión, diagramas de caja y gráficos de barras.
+   <br>
+
+5. **Manejo de Valores Faltantes:**
+   Identifica y maneja los valores faltantes de manera adecuada. Puedes eliminar filas o imputar valores faltantes según la naturaleza del conjunto de datos y el impacto en tu análisis.
+   <br>
+
+6. **Detección de Valores Atípicos:**
+   Busca valores atípicos o outliers que puedan afectar tus resultados. Utiliza gráficos y métodos estadísticos para identificarlos.
+   <br>
+
+7. **Análisis de Relaciones:**
+   Explora las relaciones entre las variables. Utiliza gráficos de correlación, matrices de dispersión y mapas de calor para identificar patrones y asociaciones.
+   <br>
+
+8. **Segmentación de Datos:**
+   Si es relevante para tu proyecto, segmenta los datos en subconjuntos basados en ciertas características. Esto puede ayudarte a comprender mejor diferentes grupos dentro de tus datos.
+   <br>
+
+9. **Análisis Temporal (si es aplicable):**
+   Si tus datos incluyen información temporal, realiza análisis de series temporales para identificar tendencias y patrones a lo largo del tiempo.
+   <br>
+
+10. **Presentación de Resultados Preliminares:**
+   Comparte tus hallazgos preliminares en informes o visualizaciones que ayuden a comunicar la información de manera efectiva.
+   <br>
+
+11. **Iteración y Refinamiento:**
+   A medida que obtienes una comprensión más profunda de los datos, puedes iterar en el proceso de EDA, refinando tus análisis y explorando áreas específicas con más detalle según sea necesario.
+   <br>
+
+12. **Documentación:**
+   Documenta tus observaciones, decisiones y metodologías utilizadas durante el proceso de EDA. Esto será útil para futuras referencias y para comunicar tus resultados a otros miembros del equipo.
+   <br>
+
+El EDA es una fase crítica en el proceso de análisis de datos, ya que te permite detectar problemas, identificar patrones interesantes y formular hipótesis antes de pasar a etapas más avanzadas como la modelización de datos. Es un proceso iterativo y creativo que requiere habilidades de visualización, estadísticas y conocimiento del dominio de los datos que estás analizando.
