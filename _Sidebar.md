@@ -2,7 +2,9 @@
 
 # 1. Marco inicial
 
-- [Metodología del proyecto](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-metodologia-del-proyecto)
+<details>
+<summary>Metodología del proyecto 👇</summary>
+
   - [Tabla de contenido](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-metodologia-del-proyecto#tabla-de-contenido)
   - [1. Conceptos asociados](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-metodologia-del-proyecto#1-conceptos-asociados)
   - [2. Team Developer](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-metodologia-del-proyecto#2-team-developer)
@@ -10,8 +12,11 @@
     - [3.1. Equipo de Data Engineering](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-metodologia-del-proyecto#31-equipo-de-data-engineering)
     - [3.2. Equipo de Data Science](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-metodologia-del-proyecto#32-equipo-de-data-science)
     - [3.3. Equipo de Data Analysis](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-metodologia-del-proyecto#33-equipo-de-data-analysis)
+</details>
 
-- [Product Backlog](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog)
+<details>
+<summary>Product Backlog 👇</summary>
+
   - [Tabla de contenidos](#tabla-de-contenidos)
   - [1. Contexto](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#1-contexto)
   - [2. Propuesta](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#2-propuesta)
@@ -25,8 +30,11 @@
     - [4.4. Restricciones](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#44-restricciones)
     - [4.5. Supuestos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#45-supuestos)
   - [5. Indicadores de rendimiento (KPI's)](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#5-indicadores-de-rendimiento-kpis)
+</details>
 
-- [Manual de buenas prácticas](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-manual-de-buenas-practicas)
+<details>
+<summary>Manual de buenas prácticas 👇</summary>
+
   - [Tabla de contenido](#tabla-de-contenido)
   - [1. Creación de Wikis](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-manual-de-buenas-practicas#1-creación-de-wikis)
   - [2. Nomenclatura para nombres](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-manual-de-buenas-practicas#2-nomenclatura-para-nombres)
@@ -35,6 +43,8 @@
   - [5. Creación de pull request](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-manual-de-buenas-practicas#5-creación-de-pull-request)
     - [5.1. De la rama personal a la rama del equipo](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-manual-de-buenas-practicas#51-de-la-rama-personal-a-la-rama-del-equipo)
     - [5.2. De la rama del equipo a la rama principal](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-manual-de-buenas-practicas#52-de-la-rama-del-equipo-a-la-rama-principal)
+</details>
+
 
 # 2. Data Engineer
 
@@ -64,7 +74,10 @@
     - [Comunicación en Equipo - Slack](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-stack-tecnologico-data-analysis#comunicaci%C3%B3n-en-equipo---slack)
     - [Videoconferencias - Google Meet](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-stack-tecnologico-data-analysis#videoconferencias---google-meet)
 
-# 5. Conceptos generales
+# 5. Conceptos clave
+
+<details>
+<summary>Contenido 👇</summary>
 
 - [Tabla de contenidos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#tabla-de-contenidos)
 - [1. Qué es una metodología de trabajo?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#1-qué-es-una-metodología-de-trabajo)
@@ -73,3 +86,4 @@
 - [4. Cómo se define el alcance del proyecto?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#4-cómo-se-define-el-alcance-del-proyecto)
 - [5. En qué consiste un Analisis Exploratorio de Datos (EDA)](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#5-en-qué-consiste-un-analisis-exploratorio-de-datos-eda)
 - [6. Qué es una recesión económica?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#6-qué-es-una-recesión-económica)
+</details>
