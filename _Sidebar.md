@@ -1,20 +1,42 @@
 [¡Bienvenido a la Wiki del Proyecto! ](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki)
 
 # 1. Marco inicial
+
+- [Metodología del proyecto](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-metodologia-del-proyecto)
+  - [Tabla de contenido](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-metodologia-del-proyecto#tabla-de-contenido)
+  - [1. Conceptos asociados](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-metodologia-del-proyecto#1-conceptos-asociados)
+  - [2. Team Developer](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-metodologia-del-proyecto#2-team-developer)
+  - [3. Responsabilidades](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-metodologia-del-proyecto#3-responsabilidades)
+    - [3.1. Equipo de Data Engineering](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-metodologia-del-proyecto#31-equipo-de-data-engineering)
+    - [3.2. Equipo de Data Science](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-metodologia-del-proyecto#32-equipo-de-data-science)
+    - [3.3. Equipo de Data Analysis](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-metodologia-del-proyecto#33-equipo-de-data-analysis)
+    <br>
+
 - [Product Backlog](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog)
   - [Tabla de contenidos](#tabla-de-contenidos)
-  - [Contexto](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#1-contexto)
-  - [Propuesta](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#2-propuesta)
-  - [Objetivos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#3-objetivos)
-    - [Objetivo General](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#31-objetivo-general)
-    - [Objetivos específicos](#32-objetivos-específicos)
-  - [Alcance](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#4-alcance)
-    - [Entregables](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#41-entregables)
-    - [Características de los entregables](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#42-características-de-los-entregables)
-    - [Criterios de aceptación](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#43-criterios-de-aceptación)
-    - [Restricciones](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#44-restricciones)
-    - [Supuestos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#45-supuestos)
-  - [Indicadores de rendimiento (KPI's)](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#5-indicadores-de-rendimiento-kpis)
+  - [1. Contexto](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#1-contexto)
+  - [2. Propuesta](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#2-propuesta)
+  - [3. Objetivos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#3-objetivos)
+    - [3.1. Objetivo General](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#31-objetivo-general)
+    - [3.2. Objetivos específicos](#32-objetivos-específicos)
+  - [4. Alcance](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#4-alcance)
+    - [4.1. Entregables](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#41-entregables)
+    - [4.2. Características de los entregables](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#42-características-de-los-entregables)
+    - [4.3. Criterios de aceptación](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#43-criterios-de-aceptación)
+    - [4.4. Restricciones](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#44-restricciones)
+    - [4.5. Supuestos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#45-supuestos)
+  - [5. Indicadores de rendimiento (KPI's)](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#5-indicadores-de-rendimiento-kpis)
+    <br>
+
+- [Manual de buenas prácticas](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-manual-de-buenas-practicas)
+  - [Tabla de contenido](#tabla-de-contenido)
+  - [1. Creación de Wikis](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-manual-de-buenas-practicas#1-creación-de-wikis)
+  - [2. Nomenclatura para nombres](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-manual-de-buenas-practicas#2-nomenclatura-para-nombres)
+  - [3. Creación y asignación de ramas](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-manual-de-buenas-practicas#3-creación-y-asignación-de-ramas)
+  - [4. Creación de commits](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-manual-de-buenas-practicas#4-creación-de-commits)
+  - [5. Creación de pull request](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-manual-de-buenas-practicas#5-creación-de-pull-request)
+    - [5.1. De la rama personal a la rama del equipo](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-manual-de-buenas-practicas#51-de-la-rama-personal-a-la-rama-del-equipo)
+    - [5.2. De la rama del equipo a la rama principal](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-manual-de-buenas-practicas#52-de-la-rama-del-equipo-a-la-rama-principal)
 
 # 2. Data Engineer
 
@@ -49,6 +71,5 @@
 - [Qué es una metodología de trabajo?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-metodologia-de-trabajo)
 - [Qué es SCRUM?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-metodologia-scrum)
 - [Qué es un stack tecnológico?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-stack-tecnologico)
-- [Cúales don las responsabilidades del equipo de Data dentro de un proyecto?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-responsabilidades-equipo-data)
 - [Cómo se define el alcance de un proyecto?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-alcance-del-proyecto)
 - [Qué es y cómo hacer un Analisis Exploratorio de Datos (EDA)?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-proceso-de-eda)
