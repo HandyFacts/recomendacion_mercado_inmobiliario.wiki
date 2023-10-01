@@ -1,17 +1,18 @@
 # Tabla de contenidos
 
-- [1. CONTEXTO](#1-contexto)
-- [2. PROPUESTA](#2-propuesta)
-- [3. OBJETIVOS](#3-objetivos)
-  - [3.1. OBJETIVO GENERAL](#31-objetivo-general)
-  - [3.2. OBJETIVOS ESPECIFICOS](#32-objetivos-especificos)
-- [4. ALCANCE](#4-alcance)
+- [Tabla de contenidos](#tabla-de-contenidos)
+- [1. Contexto](#1-contexto)
+- [2. Propuesta](#2-propuesta)
+- [3. Objetivos](#3-objetivos)
+  - [3.1. Objetivo General](#31-objetivo-general)
+  - [3.2. Objetivos específicos](#32-objetivos-específicos)
+- [4. Alcance](#4-alcance)
   - [4.1. Entregables](#41-entregables)
   - [4.2. Características de los entregables](#42-características-de-los-entregables)
   - [4.3. Criterios de aceptación](#43-criterios-de-aceptación)
   - [4.4. Restricciones](#44-restricciones)
   - [4.5. Supuestos](#45-supuestos)
-- [5. Indicadores de rendimiento KPIs](#5-indicadores-de-rendimiento-kpis)
+- [5. Indicadores de rendimiento (KPI's)](#5-indicadores-de-rendimiento-kpis)
 
 
 # 1. Contexto
