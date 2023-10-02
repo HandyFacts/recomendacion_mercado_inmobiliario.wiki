@@ -47,12 +47,25 @@
 
 # 2. Data Engineer
 
-- [Stack tecnológico](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-stack-tecnologico-data-engineering)
-    - [Backend](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-stack-tecnologico-data-engineering#back-end)
-    - [Frontend](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-stack-tecnologico-data-engineering#front-end)
-    - [Google Cloud Storage](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-stack-tecnologico-data-engineering#google-cloud-storage)
-    - [Google Cloud Funtions](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-stack-tecnologico-data-engineering#google-cloud-functions)
-    - [Google Cloud scheduler](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-stack-tecnologico-data-engineering#google-cloud-scheduler) 
+<details>
+<summary>Stack Tecnológico 👇</summary>
+
+- [Tabla de contenidos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-stack-tecnologico-data-engineering#tabla-de-contenidos)
+- [1. Back-end y Front-end](#1-stack-tecnológico-back-end-y-front-end)
+  - [1.1. Back-end](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-stack-tecnologico-data-engineering#11-back-end)
+  - [1.2. Front-end](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-stack-tecnologico-data-engineering#12-front-end)
+- [2. Google Cloud](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-stack-tecnologico-data-engineering#2-google-cloud)
+  - [2.1. Google Cloud Storage](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-stack-tecnologico-data-engineering#21-google-cloud-storage)
+    - [2.1.1. Introducción](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-stack-tecnologico-data-engineering#211-introducción)
+    - [2.1.2. Configuración inicial](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-stack-tecnologico-data-engineering#212-configuración-inicial)
+    - [2.1.3. Uso básico](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-stack-tecnologico-data-engineering#213-uso-básico)
+  - [2.2. Google Cloud Functions](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-stack-tecnologico-data-engineering#22-google-cloud-functions)
+    - [2.2.1. Introducción](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-stack-tecnologico-data-engineering#221-introducción)
+    - [2.2.2. Configuración inicial](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-stack-tecnologico-data-engineering#222-configuración-inicial)
+    - [2.2.3. Uso básico](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-stack-tecnologico-data-engineering#223-uso-básico)
+  - [2.3. Google Cloud Scheduler](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-stack-tecnologico-data-engineering#23-google-cloud-scheduler)
+  
+</details>
 
 # 3. Data Scientist
 
@@ -82,7 +95,9 @@
 - [1. Qué es una metodología de trabajo?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#1-qué-es-una-metodología-de-trabajo)
 - [2. Qué es Scrum?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#2-qué-es-scrum)
 - [3. Qué es un stack tecnológico?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#3-qué-es-un-stack-tecnológico)
-- [4. Cómo se define el alcance del proyecto?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#4-cómo-se-define-el-alcance-del-proyecto)
+- [4. Qué es un stack tecnológico?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#4-qué-es-un-stack-tecnológico)
+  - [4.1. Stack Tecnológico Data Engineering](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#41-stack-tecnológico-data-engineering)
 - [5. En qué consiste un Analisis Exploratorio de Datos (EDA)](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#5-en-qué-consiste-un-analisis-exploratorio-de-datos-eda)
 - [6. Qué es una recesión económica?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#6-qué-es-una-recesión-económica)
+
 </details>
