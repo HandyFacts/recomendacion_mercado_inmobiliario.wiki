@@ -69,22 +69,47 @@
 
 # 3. Data Scientist
 
-- [Stack tecnologico](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-stack-tecnologico-data-science)
-    - [Lenguaje de Programación - Python](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-stack-tecnologico-data-science#lenguaje-de-programaci%C3%B3n---python)
-    - [Bibliotecas Principales](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-stack-tecnologico-data-science#bibliotecas-principales)
-    - [Modelos de Machine Learning](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-stack-tecnologico-data-science#modelos-de-machine-learning)
-    - [Manipulación de Datos y Visualización](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-stack-tecnologico-data-science#manipulaci%C3%B3n-de-datos-y-visualizaci%C3%B3n)
-    - [Otras Tecnologías](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-stack-tecnologico-data-science#otras-tecnolog%C3%ADas)
+<details>
+<summary>Stack Tecnológico 👇</summary>
+
+- [Tabla de contenidos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-stack-tecnologico-data-science#tabla-de-contenidos)
+- [1. Lenguaje de Programación](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-stack-tecnologico-data-science#1-lenguaje-de-programación)
+- [2. Bibliotecas Principales](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-stack-tecnologico-data-science#2-bibliotecas-principales)
+  - [2.1. Scikit-Learn](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-stack-tecnologico-data-science#21-scikit-learn)
+  - [2.2. Statsmodels](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-stack-tecnologico-data-science#22-statsmodels)
+  - [2.3. Pandas](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-stack-tecnologico-data-science#23-pandas)
+  - [2.4. NumPy](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-stack-tecnologico-data-science#24-numpy)
+- [3. Modelos de Machine Learning](#3-modelos-de-machine-learning)
+  - [3.1. XGBoost](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-stack-tecnologico-data-science#31-xgboost)
+  - [3.2. ARIMA](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-stack-tecnologico-data-science#32-arima)
+- [4. Manipulación de Datos y Visualización](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-stack-tecnologico-data-science#4-manipulación-de-datos-y-visualización)
+  - [4.1. Matplotlib y Seaborn](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-stack-tecnologico-data-science#41-matplotlib-y-seaborn)
+- [5. Otras Tecnologías](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-stack-tecnologico-data-science#5-otras-tecnologías)
+  - [5.1. Jupyter Notebook](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-stack-tecnologico-data-science#51-jupyter-notebook)
+- [6. Sistema de Control de Versiones](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-stack-tecnologico-data-science#6-sistema-de-control-de-versiones)
+  - [6.1. Git](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-stack-tecnologico-data-science#61-git)
+- [7. Entorno de Desarrollo](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-stack-tecnologico-data-science#7-entorno-de-desarrollo)
+  - [7.1. Visual Studio Code](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-stack-tecnologico-data-science#71-visual-studio-code)
+
+</details>
 
 # 4. Data Analyst
 
+<details>
+<summary>Stack Tecnológico 👇</summary>
+
 - [Stack Tecnológico](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-stack-tecnologico-data-analysis)
-    - [Lenguaje de Programación - Python](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-stack-tecnologico-data-analysis#lenguaje-de-programaci%C3%B3n---python)
-    - [Entorno Interactivo - Jupyter Notebook](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-stack-tecnologico-data-analysis#entorno-interactivo---jupyter-notebook)
-    - [Herramienta de Visualización - Power BI](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-stack-tecnologico-data-analysis#herramienta-de-visualizaci%C3%B3n---power-bi)
-    - [Biblioteca de Visualización - Matplotlib](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-stack-tecnologico-data-analysis#biblioteca-de-visualizaci%C3%B3n---matplotlib)
-    - [Comunicación en Equipo - Slack](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-stack-tecnologico-data-analysis#comunicaci%C3%B3n-en-equipo---slack)
-    - [Videoconferencias - Google Meet](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-stack-tecnologico-data-analysis#videoconferencias---google-meet)
+
+
+- [Tabla de contenidos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-stack-tecnologico-data-analysis#tabla-de-contenidos)
+- [1. Lenguaje de Programación - Python](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-stack-tecnologico-data-analysis#1-lenguaje-de-programación---python)
+- [2. Entorno Interactivo - Jupyter Notebook](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-stack-tecnologico-data-analysis#2-entorno-interactivo---jupyter-notebook)
+- [3. Herramienta de Visualización - Power BI](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-stack-tecnologico-data-analysis#3-herramienta-de-visualización---power-bi)
+- [4. Biblioteca de Visualización - Matplotlib](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-stack-tecnologico-data-analysis#4-biblioteca-de-visualización---matplotlib)
+- [5. Comunicación en Equipo - Slack](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-stack-tecnologico-data-analysis#5-comunicación-en-equipo---slack)
+- [6. Videoconferencias - Google Meet](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-stack-tecnologico-data-analysis#6-videoconferencias---google-meet)
+
+</details>
 
 # 5. Conceptos clave
 
