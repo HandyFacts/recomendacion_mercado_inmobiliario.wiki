@@ -98,9 +98,6 @@
 <details>
 <summary>👇 Stack Tecnológico</summary>
 
-- [Stack Tecnológico](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-stack-tecnologico-data-analysis)
-
-
 - [Tabla de contenidos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-stack-tecnologico-data-analysis#tabla-de-contenidos)
 - [1. Lenguaje de Programación - Python](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-stack-tecnologico-data-analysis#1-lenguaje-de-programación---python)
 - [2. Entorno Interactivo - Jupyter Notebook](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-stack-tecnologico-data-analysis#2-entorno-interactivo---jupyter-notebook)
