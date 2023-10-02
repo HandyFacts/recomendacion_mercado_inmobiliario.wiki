@@ -1,15 +1,16 @@
-# Tabla de contenidos
+# 1. Tabla de contenidos
 
-- [Tabla de contenidos](#tabla-de-contenidos)
-- [1. Qué es una metodología de trabajo?](#1-qué-es-una-metodología-de-trabajo)
-- [2. Qué es Scrum?](#2-qué-es-scrum)
-- [3. Qué es un stack tecnológico?](#3-qué-es-un-stack-tecnológico)
-- [4. Cómo se define el alcance del proyecto?](#4-cómo-se-define-el-alcance-del-proyecto)
-- [5. En qué consiste un Analisis Exploratorio de Datos (EDA)](#5-en-qué-consiste-un-analisis-exploratorio-de-datos-eda)
-- [6. Qué es una recesión económica?](#6-qué-es-una-recesión-económica)
+- [1. Tabla de contenidos](#1-tabla-de-contenidos)
+- [2. Qué es una metodología de trabajo?](#2-qué-es-una-metodología-de-trabajo)
+- [3. Qué es Scrum?](#3-qué-es-scrum)
+- [4. Qué es un stack tecnológico?](#4-qué-es-un-stack-tecnológico)
+  - [4.1. Stack Tecnológico Data Engineering](#41-stack-tecnológico-data-engineering)
+- [5. Cómo se define el alcance del proyecto?](#5-cómo-se-define-el-alcance-del-proyecto)
+- [6. En qué consiste un Analisis Exploratorio de Datos (EDA)](#6-en-qué-consiste-un-analisis-exploratorio-de-datos-eda)
+- [7. Qué es una recesión económica?](#7-qué-es-una-recesión-económica)
 
 
-# 1. Qué es una metodología de trabajo?
+# 2. Qué es una metodología de trabajo?
 
 Una metodología de trabajo para un proyecto es un conjunto de procesos, técnicas, herramientas y directrices organizadas de manera sistemática y estructurada que se utilizan para planificar, ejecutar y controlar un proyecto desde su inicio hasta su conclusión. Estas metodologías están diseñadas para ayudar a los equipos a lograr los objetivos del proyecto de manera eficiente y efectiva, minimizando los riesgos y optimizando el uso de los recursos disponibles.
 
@@ -52,7 +53,7 @@ Cada metodología tiene sus propias ventajas y desafíos, y la elección de la m
 
 ---
 
-# 2. Qué es Scrum?
+# 3. Qué es Scrum?
 
 Scrum es un marco de trabajo ágil ampliamente utilizado en la gestión de proyectos, especialmente en el desarrollo de software. Fue creado originalmente para mejorar la eficiencia y la flexibilidad en equipos de desarrollo de software, pero su enfoque en la colaboración, la adaptabilidad y la entrega de valor rápidamente ha llevado a su adopción en una variedad de industrias y tipos de proyectos.
 
@@ -89,7 +90,7 @@ El objetivo principal de Scrum es permitir la entrega de valor de manera más r�
 
 ---
 
-# 3. Qué es un stack tecnológico?
+# 4. Qué es un stack tecnológico?
 
 Un stack tecnológico, en el contexto del análisis, ciencia e ingeniería de datos, se refiere a un conjunto de herramientas, tecnologías y plataformas que se utilizan de manera conjunta para realizar diversas tareas relacionadas con el procesamiento, almacenamiento, análisis y visualización de datos. Estas herramientas se organizan en capas o componentes que trabajan juntos para abordar los desafíos específicos de gestionar y analizar datos de manera eficiente y efectiva.
 
@@ -129,9 +130,34 @@ El objetivo de un stack tecnológico en el área de análisis, ciencia e ingenie
 
 El stack tecnológico puede variar según las necesidades específicas de una empresa u organización y el tipo de proyectos que se estén llevando a cabo. La elección de las herramientas y tecnologías en un stack tecnológico debe estar alineada con los objetivos y los recursos disponibles para garantizar un flujo eficiente de trabajo en el análisis, la ciencia y la ingeniería de datos.
 
+## 4.1. Stack Tecnológico Data Engineering
+
+1. **Plataforma de Nube**:
+   *Google Cloud Platform (GCP):* Plataforma en la nube que utilizamos para almacenar, procesar y gestionar nuestros datos.
+   <br>
+
+2. **Almacenamiento de Datos**:
+   *Google Cloud Storage (GCS):* Almacenamiento en la nube escalable para datos en bruto y procesados.
+   <br>
+
+3. **Procesamiento de Datos**:
+   *Google Cloud Dataflow:* Procesamiento de datos en tiempo real y por lotes.
+   <br>
+
+4. **Orquestación de Trabajos**:
+   *Google Cloud Composer:* Orquestación de flujos de trabajo y tareas.
+   <br>
+
+5. **Bases de Datos**:
+   *Google BigQuery:* Almacenamiento y análisis de datos a gran escala.
+   <br>
+
+6. **Programación y Desarrollo**:
+   *Python:* Lenguaje principal para la escritura de scripts y transformaciones de datos.
+
 ---
 
-# 4. Cómo se define el alcance del proyecto?
+# 5. Cómo se define el alcance del proyecto?
 
 El alcance de un proyecto se refiere a la descripción detallada de los objetivos, entregables, actividades, límites y requisitos que definen qué se incluirá y qué no se incluirá en el proyecto. Definir el alcance de un proyecto es un paso fundamental en la gestión de proyectos, ya que establece las bases para la planificación, ejecución y control del proyecto. Aquí te explico cómo definir el alcance de un proyecto:
 
@@ -179,7 +205,7 @@ La definición precisa del alcance es esencial para evitar la "deriva de alcance
 
 ---
 
-# 5. En qué consiste un Analisis Exploratorio de Datos (EDA)
+# 6. En qué consiste un Analisis Exploratorio de Datos (EDA)
 
 El Análisis Exploratorio de Datos (EDA, por sus siglas en inglés) es un paso fundamental en cualquier proyecto de Ciencia de Datos o Análisis de Datos. Su objetivo principal es comprender y familiarizarse con los datos antes de realizar análisis más avanzados. Aquí te indico cómo llevar a cabo un proceso de EDA:
 
@@ -235,7 +261,7 @@ El EDA es una fase crítica en el proceso de análisis de datos, ya que te permi
 
 ---
 
-# 6. Qué es una recesión económica?
+# 7. Qué es una recesión económica?
 
 Una recesión económica a nivel nacional se refiere a un período de declive prolongado en la actividad económica de un país, caracterizado por una disminución significativa en múltiples indicadores económicos clave. Durante una recesión, la producción económica disminuye, las empresas pueden reducir la producción o cerrar, y el desempleo tiende a aumentar. Las recesiones son fenómenos económicos normales pero disruptivos que pueden tener un impacto profundo en la vida de las personas y en la economía en general.
 
