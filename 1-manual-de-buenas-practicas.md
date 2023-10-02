@@ -125,10 +125,13 @@ Define los tipos de commit
 
 - **Ejemplo de uso:**
   <br>
+
   - En la mañana descargo actualizaciones:
     1. **PR** *dev_ana* **from** *main*
     2. **PR** *dev_ana_ivan* **from** *dev_ana*
    <br>
+
   - En la noche subo actualizaciones:
     1. **PR** *dev_ana* **from** *dev_ana_ivan*
     2. **PR** *main* **from** *dev_ana*
+   <br>
