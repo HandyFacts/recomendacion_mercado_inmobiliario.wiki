@@ -6,8 +6,6 @@
 - [3. Creación y asignación de ramas](#3-creación-y-asignación-de-ramas)
 - [4. Creación de commits](#4-creación-de-commits)
 - [5. Creación de pull request](#5-creación-de-pull-request)
-  - [5.1. De la rama personal a la rama del equipo](#51-de-la-rama-personal-a-la-rama-del-equipo)
-  - [5.2. De la rama del equipo a la rama principal](#52-de-la-rama-del-equipo-a-la-rama-principal)
 
 ---
 
@@ -118,19 +116,23 @@ Define los tipos de commit
 
 # 5. Creación de pull request
 
-## 5.1. De la rama personal a la rama del equipo
+- Cada PR debe resolver una única cosa y estar asociado a un único commit realizado en la rama.
+<br>
 
-- Cada PR debe resolver una única cosa y estar asociado a un único commit realizado en la rama.<br>
-- **Titulo del PR**: el título del commit asociado.<br>
-- **Cuerpo del PR**: el cuerpo del commit asociado.<br>
-- Después de crearlo completar los campos:
-  - **Reviewers**: debe ser otro compañero de área.
-  - **Assignees**: asignarse uno mismo.
+- **Titulo del PR**: 50 caracteres. Relacionado con el titulo del commit asociado (accion que realiza el commit).
+<br>
 
-## 5.2. De la rama del equipo a la rama principal
+- **Cuerpo del PR**: 150 caracteres. Relacionado a la descripcion del commit asociado (descripcion de la accion que realiza el commit).
+<br>
 
-- **Titulo del PR**: <rama_principal> from <rama_equipo>.<br>
-- **Cuerpo del PR**: Resumen del desarrollo implementado desde el PR anterior.<br>
-- Después de crearlo completar los campos:
-  - **Reviewers**: debe ser un compañero de otra área.
-  - **Assignees**: debe ser los miembros del mismo equipo.
+- **Ejemplo de uso:**
+  <br>
+
+  - En la mañana descargo actualizaciones:
+    1. **PR** *dev_ana* **from** *main*
+    2. **PR** *dev_ana_ivan* **from** *dev_ana*
+   <br>
+
+  - En la noche subo actualizaciones:
+    1. **PR** *dev_ana* **from** *dev_ana_ivan*
+    2. **PR** *main* **from** *dev_ana*
