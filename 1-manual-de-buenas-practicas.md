@@ -117,22 +117,16 @@ Define los tipos de commit
 # 5. Creación de pull request
 
 - Cada PR debe resolver una única cosa y estar asociado a un único commit realizado en la rama.
-<br>
 
 - **Titulo del PR**: 50 caracteres. Relacionado con el titulo del commit asociado (accion que realiza el commit).
-<br>
 
 - **Cuerpo del PR**: 150 caracteres. Relacionado a la descripcion del commit asociado (descripcion de la accion que realiza el commit).
 <br>
 
 - **Ejemplo de uso:**
-  <br>
-
   - En la mañana descargo actualizaciones:
     1. **PR** *dev_ana* **from** *main*
     2. **PR** *dev_ana_ivan* **from** *dev_ana*
-   <br>
-
   - En la noche subo actualizaciones:
     1. **PR** *dev_ana* **from** *dev_ana_ivan*
     2. **PR** *main* **from** *dev_ana*
