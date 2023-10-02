@@ -3,7 +3,7 @@
 # 1. Marco inicial
 
 <details>
-<summary>Metodología del proyecto 👇</summary>
+<summary>👇 Metodología del proyecto</summary>
 
   - [Tabla de contenido](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-metodologia-del-proyecto#tabla-de-contenido)
   - [1. Conceptos asociados](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-metodologia-del-proyecto#1-conceptos-asociados)
@@ -15,7 +15,7 @@
 </details>
 
 <details>
-<summary>Product Backlog 👇</summary>
+<summary>👇 Product Backlog</summary>
 
   - [Tabla de contenidos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#tabla-de-contenidos)
   - [1. Contexto](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#1-contexto)
@@ -33,7 +33,7 @@
 </details>
 
 <details>
-<summary>Manual de buenas prácticas 👇</summary>
+<summary>👇 Manual de buenas prácticas</summary>
 
   - [Tabla de contenido](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-manual-de-buenas-practicas#tabla-de-contenido)
   - [1. Creación de Wikis](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-manual-de-buenas-practicas#1-creación-de-wikis)
@@ -48,7 +48,7 @@
 # 2. Data Engineer
 
 <details>
-<summary>Stack Tecnológico 👇</summary>
+<summary>👇 Stack Tecnológico</summary>
 
 - [Tabla de contenidos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-stack-tecnologico-data-engineering#tabla-de-contenidos)
 - [1. Back-end y Front-end](#1-stack-tecnológico-back-end-y-front-end)
@@ -70,7 +70,7 @@
 # 3. Data Scientist
 
 <details>
-<summary>Stack Tecnológico 👇</summary>
+<summary>👇 Stack Tecnológico</summary>
 
 - [Tabla de contenidos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-stack-tecnologico-data-science#tabla-de-contenidos)
 - [1. Lenguaje de Programación](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-stack-tecnologico-data-science#1-lenguaje-de-programación)
@@ -96,7 +96,7 @@
 # 4. Data Analyst
 
 <details>
-<summary>Stack Tecnológico 👇</summary>
+<summary>👇 Stack Tecnológico</summary>
 
 - [Stack Tecnológico](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-stack-tecnologico-data-analysis)
 
@@ -114,7 +114,7 @@
 # 5. Conceptos clave
 
 <details>
-<summary>Conceptos 👇</summary>
+<summary>👇 Conceptos</summary>
 
 - [Tabla de contenidos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#tabla-de-contenidos)
 - [1. Qué es una metodología de trabajo?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#1-qué-es-una-metodología-de-trabajo)
@@ -125,4 +125,4 @@
 - [5. En qué consiste un Analisis Exploratorio de Datos (EDA)](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#5-en-qué-consiste-un-analisis-exploratorio-de-datos-eda)
 - [6. Qué es una recesión económica?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#6-qué-es-una-recesión-económica)
 
-</details>
+  </details>
