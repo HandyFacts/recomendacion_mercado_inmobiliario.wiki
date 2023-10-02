@@ -114,7 +114,7 @@
 # 5. Conceptos clave
 
 <details>
-<summary>Contenido 👇</summary>
+<summary>Conceptos 👇</summary>
 
 - [Tabla de contenidos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#tabla-de-contenidos)
 - [1. Qué es una metodología de trabajo?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#1-qué-es-una-metodología-de-trabajo)
