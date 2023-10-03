@@ -8,6 +8,7 @@
 - [4. Cómo se define el alcance del proyecto?](#4-cómo-se-define-el-alcance-del-proyecto)
 - [5. En qué consiste un Analisis Exploratorio de Datos (EDA)](#5-en-qué-consiste-un-analisis-exploratorio-de-datos-eda)
 - [6. Qué es una recesión económica?](#6-qué-es-una-recesión-económica)
+- [7. Qué es "arquitectura de datos"?](#7-qué-es-arquitectura-de-datos)
 
 
 # 1. Qué es una metodología de trabajo?
@@ -308,3 +309,31 @@ A continuación, se presentan algunos de los indicadores más comunes que se uti
     <br>
 
 Es importante destacar que una recesión se confirma generalmente después de que se han observado varios de estos indicadores durante un período sostenido. Los economistas y analistas económicos utilizan estos datos y otros indicadores para evaluar y predecir el estado de la economía y tomar medidas para abordar los desafíos económicos.
+
+---
+
+# 7. Qué es "arquitectura de datos"?
+
+La arquitectura de datos en un proyecto de datos se refiere a la estructura y diseño general que define cómo se almacenan, organizan, gestionan y acceden a los datos dentro del proyecto. Es un componente esencial para garantizar que los datos sean consistentes, confiables, seguros y accesibles para su uso en análisis, informes y otras aplicaciones.
+
+En cuanto a los roles en un proyecto de datos, cada uno de los roles que mencionaste (ingeniero de datos, científico de datos y analista de datos) puede estar involucrado en la creación y diseño de la arquitectura de datos, pero sus responsabilidades específicas pueden variar:
+
+1. **Ingeniero de Datos**:
+   - Los ingenieros de datos se centran en la construcción y mantenimiento de pipelines de datos, la recopilación de datos desde diversas fuentes, su procesamiento y su carga en sistemas de almacenamiento de datos.
+   - Son responsables de diseñar y mantener bases de datos, data warehouses y sistemas de procesamiento de datos en tiempo real.
+   - Trabajan en la infraestructura y en asegurar la integridad y disponibilidad de los datos.
+<br>
+
+2. **Científico de Datos**:
+   - Los científicos de datos se centran en el análisis de datos para extraer conocimientos, patrones y tendencias. Si bien no son responsables directos de la infraestructura, requieren una comprensión sólida de la arquitectura de datos para acceder y trabajar con los datos de manera efectiva.
+   - Colaboran con los ingenieros de datos para acceder a los datos que necesitan y pueden proponer mejoras en la estructura de los datos para fines analíticos.
+<br>
+
+3. **Analista de Datos**:
+   - Los analistas de datos utilizan los datos para generar informes, visualizaciones y análisis que apoyen la toma de decisiones.
+   - Si bien no diseñan la arquitectura de datos, dependen de ella para acceder a los datos relevantes y confiables que necesitan para sus análisis.
+
+En general, el diseño y la implementación de la arquitectura de datos son responsabilidades compartidas entre ingenieros de datos y científicos de datos. Los ingenieros se encargan de la infraestructura y la gestión de datos, mientras que los científicos de datos utilizan esta infraestructura para realizar análisis avanzados. Los analistas de datos, por otro lado, dependen de la arquitectura de datos para obtener datos listos para su análisis y generación de informes.
+
+En proyectos más grandes, puede haber roles específicos, como un "arquitecto de datos", que se dediquen principalmente a diseñar la arquitectura de datos y garantizar su alineación con los objetivos del proyecto y las necesidades del negocio.
+
