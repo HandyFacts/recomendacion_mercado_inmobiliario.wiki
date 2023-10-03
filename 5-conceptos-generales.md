@@ -9,6 +9,7 @@
 - [5. En qué consiste un Analisis Exploratorio de Datos (EDA)](#5-en-qué-consiste-un-analisis-exploratorio-de-datos-eda)
 - [6. Qué es una recesión económica?](#6-qué-es-una-recesión-económica)
 - [7. Qué es "arquitectura de datos"?](#7-qué-es-arquitectura-de-datos)
+  - [7.1 Roles dentro de la "aquitectura de datos"](#71-roles-dentro-de-la-aquitectura-de-datos)
 
 
 # 1. Qué es una metodología de trabajo?
@@ -315,6 +316,36 @@ Es importante destacar que una recesión se confirma generalmente después de qu
 # 7. Qué es "arquitectura de datos"?
 
 La arquitectura de datos en un proyecto de datos se refiere a la estructura y diseño general que define cómo se almacenan, organizan, gestionan y acceden a los datos dentro del proyecto. Es un componente esencial para garantizar que los datos sean consistentes, confiables, seguros y accesibles para su uso en análisis, informes y otras aplicaciones.
+
+Dentro de la arquitectura de datos de un proyecto, se deben definir una serie de componentes y aspectos clave para garantizar una gestión efectiva y coherente de los datos. A continuación, se enumeran algunos de los elementos que se deben definir dentro de la arquitectura de datos:
+
+1. **Modelo de Datos:** Define cómo se estructuran y organizan los datos en el proyecto. Esto incluye la creación de esquemas de bases de datos, tablas, relaciones y atributos.
+<br>
+
+2. **Fuentes de Datos:** Identifica y documenta las fuentes de datos de las que se obtendrá información. Puede incluir bases de datos internas, sistemas externos, APIs, archivos, sensores, etc.
+<br>
+
+3. **Integración de Datos:** Especifica cómo se recopilarán, transformarán y cargarán los datos desde las diferentes fuentes hacia el repositorio central de datos. Esto puede implicar la creación de pipelines de datos y procesos ETL (Extract, Transform, Load).
+<br>
+
+4. **Almacenamiento de Datos:** Define la infraestructura y la tecnología de almacenamiento utilizada para mantener los datos. Esto puede incluir data warehouses, bases de datos SQL o NoSQL, sistemas de archivos distribuidos, entre otros.
+<br>
+
+5. **Seguridad de Datos:** Establece políticas y procedimientos para garantizar la seguridad y privacidad de los datos. Esto puede incluir la gestión de permisos, cifrado de datos, auditorías y cumplimiento de regulaciones.
+<br>
+
+6. **Calidad de Datos:** Define estándares y reglas para garantizar la calidad de los datos, incluyendo validación, limpieza y enriquecimiento de datos.
+<br>
+
+7.  **Acceso y Consultas:** Define cómo los usuarios y aplicaciones accederán y consultarán los datos. Esto puede incluir la creación de API, herramientas de consulta y visualización de datos.
+<br>
+
+8.  **Documentación:** Documenta la arquitectura de datos, las políticas y los procedimientos para que todos los miembros del equipo tengan acceso a la información necesaria.
+<br>
+
+Estos son algunos de los elementos clave que deben definirse en la arquitectura de datos de un proyecto. La estructura y los detalles precisos de la arquitectura pueden variar según las necesidades y requisitos específicos del proyecto y la organización. Una arquitectura de datos bien diseñada es fundamental para garantizar la calidad, la disponibilidad y la confiabilidad de los datos en un proyecto.
+
+## 7.1 Roles dentro de la "aquitectura de datos"
 
 En cuanto a los roles en un proyecto de datos, cada uno de los roles que mencionaste (ingeniero de datos, científico de datos y analista de datos) puede estar involucrado en la creación y diseño de la arquitectura de datos, pero sus responsabilidades específicas pueden variar:
 
