@@ -117,9 +117,10 @@
 - [1. Qué es una metodología de trabajo?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#1-qué-es-una-metodología-de-trabajo)
 - [2. Qué es Scrum?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#2-qué-es-scrum)
 - [3. Qué es un stack tecnológico?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#3-qué-es-un-stack-tecnológico)
-- [4. Qué es un stack tecnológico?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#4-qué-es-un-stack-tecnológico)
-  - [4.1. Stack Tecnológico Data Engineering](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#41-stack-tecnológico-data-engineering)
+  - [3.1. Stack Tecnológico Data Engineering](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#41-stack-tecnológico-data-engineering)
+- [4. Cómo se define el alcance del proyecto?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#4-cómo-se-define-el-alcance-del-proyecto)
 - [5. En qué consiste un Analisis Exploratorio de Datos (EDA)](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#5-en-qué-consiste-un-analisis-exploratorio-de-datos-eda)
 - [6. Qué es una recesión económica?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#6-qué-es-una-recesión-económica)
+- [7. Qué es "arquitectura de datos"?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#7-qué-es-arquitectura-de-datos)
 
   </details>
