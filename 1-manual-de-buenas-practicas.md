@@ -70,6 +70,9 @@ Ramas permanentes del proyecto:
   - **dev_sci_adrian**: rama protegida de eliminación
   - **dev_ana**: rama protegida de eliminación y de cambios
   - **dev_ana_ivan**: rama protegida de eliminación
+<br>
+
+*El objetivo de la creación de ramas es que cada integrante pueda modificar libremente sus archivos sin afectar todo el código. De esta manera se podrán ejecutar organizadamente y demanera sgura los **pull request** como solicitud de actualización de código. (ver sección de "pull request")*
 
 ---
 
