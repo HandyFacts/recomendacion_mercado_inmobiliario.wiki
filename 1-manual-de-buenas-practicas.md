@@ -137,26 +137,19 @@ Define los tipos de commit
   - En la noche subo actualizaciones:
     1. **PR** *dev_ana* **from** *dev_ana_ivan*
     2. **PR** *main* **from** *dev_ana*
-   <br>
 
 **NOTA IMPORTANTE**:
 
   1. No se deben hacer cambios directamente en las ramas main, dev_eng, dev_sci, dev_ana. 
-   <br>
 
   2. Al final del día los cambios y actualizaciones personales deben quedar cargados a la rama main
-<br>
 
   3. Antes  de cargar los cambios a la rama main primero deben ser cargados a la rama de equipo
-<br>
 
   4.  Los cambios que realicen a las ramas de equipo deben ser consensuados con los compañeros de equipo
-<br>
 
   5. Los cambios en estas ramas de equipo deberan ser cargados desde las ramas personales
-<br>
 
   6. Para evitar conflictos en las ramas ninguno deberá trabajar desde la rama personal de otra persona ni alterar los archivos sin su consentimiento
-<br>
 
   7. Dos personas no deberan modificar los mismos archivos simultaneamente. En caso de ser necesario primero debe modificarlos una persona y subir los cambios para que después la otra persona descargue esos cambios y realice las modificaciones que necesita.
