@@ -124,7 +124,6 @@ Define los tipos de commit
 - **Titulo del PR**: 50 caracteres. Relacionado con el titulo del commit asociado (accion que realiza el commit).
 
 - **Cuerpo del PR**: 150 caracteres. Relacionado a la descripcion del commit asociado (descripcion de la accion que realiza el commit).
-<br>
 
 - **Ejemplo de uso:**
   <br>
