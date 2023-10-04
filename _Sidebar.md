@@ -123,5 +123,6 @@
 - [6. Qué es una recesión económica?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#6-qué-es-una-recesión-económica)
 - [7. Qué es "arquitectura de datos"?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#7-qué-es-arquitectura-de-datos)
 - [8. Cuál es la estructura del README de un repositorio?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#8-cuál-es-la-estructura-del-readme-de-un-repositorio)
+- [9. En qué consiste un proceso de ETL (Extract, Transform, Load)](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#9-en-qué-consiste-un-proceso-de-etl-extract-transform-load)
 
   </details>
