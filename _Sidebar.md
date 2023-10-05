@@ -108,6 +108,17 @@
 
 </details>
 
+<details>
+<summary>👇 Diccionario de datos</summary>
+
+- [Tabla de contenidos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-diccionario-de-datos#tabla-de-contenidos)
+- [Bienvenida](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-diccionario-de-datos#bienvenida)
+- [1. Dataset "demanda\_dataset.csv"](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-diccionario-de-datos#1-dataset-demanda_datasetcsv)
+- [2. Dataset "Houses\_for\_sale\_processed.csv"](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-diccionario-de-datos#2-dataset-houses_for_sale_processedcsv)
+- [3. Dataset "Houses\_sold\_processed.csv"](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-diccionario-de-datos#3-dataset-houses_sold_processedcsv)
+
+</details>
+
 # 5. Conceptos clave
 
 <details>
