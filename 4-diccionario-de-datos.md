@@ -18,47 +18,49 @@ Nuestro objetivo es brindarte la claridad y la orientación necesarias para que 
 
 # 1. Dataset "demanda_dataset.csv"
 
-| Campo | Descripción | Tipo de dato | Clave Primaria (PK) | Clave Foránea (FK) |
-|-------|-------------|--------------|---------------------|--------------------|
-| DATE  | Fecha mensual en la que se registran las ventas. | datetime.date | PK | - |
-| AL    | Alabama: Cantidad de propiedades vendidas. | int | - | FK |
-| AR    | Arkansas: Cantidad de propiedades vendidas. | int | - | FK |
-| AZ    | Arizona: Cantidad de propiedades vendidas. | int | - | FK |
-| CA    | California: Cantidad de propiedades vendidas. | int | - | FK |
-| CO    | Colorado: Cantidad de propiedades vendidas. | int | - | FK |
-| CT    | Connecticut: Cantidad de propiedades vendidas. | int | - | FK |
-| FL    | Florida: Cantidad de propiedades vendidas. | int | - | FK |
-| GA    | Georgia: Cantidad de propiedades vendidas. | int | - | FK |
-| HI    | Hawái: Cantidad de propiedades vendidas. | int | - | FK |
-| IA    | Iowa: Cantidad de propiedades vendidas. | int | - | FK |
-| ID    | Idaho: Cantidad de propiedades vendidas. | int | - | FK |
-| IL    | Illinois: Cantidad de propiedades vendidas. | int | - | FK |
-| IN    | Indiana: Cantidad de propiedades vendidas. | int | - | FK |
-| KS    | Kansas: Cantidad de propiedades vendidas. | int | - | FK |
-| KY    | Kentucky: Cantidad de propiedades vendidas. | int | - | FK |
-| LA    | Luisiana: Cantidad de propiedades vendidas. | int | - | FK |
-| MA    | Massachusetts: Cantidad de propiedades vendidas. | int | - | FK |
-| MD    | Maryland: Cantidad de propiedades vendidas. | int | - | FK |
-| MI    | Míchigan: Cantidad de propiedades vendidas. | int | - | FK |
-| MN    | Minnesota: Cantidad de propiedades vendidas. | int | - | FK |
-| MO    | Misuri: Cantidad de propiedades vendidas. | int | - | FK |
-| NC    | Carolina del Norte: Cantidad de propiedades vendidas. | int | - | FK |
-| NE    | Nebraska: Cantidad de propiedades vendidas. | int | - | FK |
-| NM    | Nuevo México: Cantidad de propiedades vendidas. | int | - | FK |
-| NV    | Nevada: Cantidad de propiedades vendidas. | int | - | FK |
-| NY    | Nueva York: Cantidad de propiedades vendidas. | int | - | FK |
-| OH    | Ohio: Cantidad de propiedades vendidas. | int | - | FK |
-| OK    | Oklahoma: Cantidad de propiedades vendidas. | int | - | FK |
-| OR    | Oregón: Cantidad de propiedades vendidas. | int | - | FK |
-| PA    | Pensilvania: Cantidad de propiedades vendidas. | int | - | FK |
-| RI    | Rhode Island: Cantidad de propiedades vendidas. | int | - | FK |
-| SC    | Carolina del Sur: Cantidad de propiedades vendidas. | int | - | FK |
-| TN    | Tennessee: Cantidad de propiedades vendidas. | int | - | FK |
-| TX    | Texas: Cantidad de propiedades vendidas. | int | - | FK |
-| UT    | Utah: Cantidad de propiedades vendidas. | int | - | FK |
-| VA    | Virginia: Cantidad de propiedades vendidas. | int | - | FK |
-| WA    | Washington: Cantidad de propiedades vendidas. | int | - | FK |
-| WI    | Wisconsin: Cantidad de propiedades vendidas. | int | - | FK |
+| Campo | Descripción | Tipo de dato |
+|-------|-------------|--------------|
+| DATE  | Fecha mensual en la que se registran las ventas. | datetime.date |
+| AL    | Alabama: Cantidad de propiedades vendidas. | int |
+| AR    | Arkansas: Cantidad de propiedades vendidas. | int |
+| AZ    | Arizona: Cantidad de propiedades vendidas. | int |
+| CA    | California: Cantidad de propiedades vendidas. | int |
+| CO    | Colorado: Cantidad de propiedades vendidas. | int |
+| CT    | Connecticut: Cantidad de propiedades vendidas. | int |
+| FL    | Florida: Cantidad de propiedades vendidas. | int |
+| GA    | Georgia: Cantidad de propiedades vendidas. | int |
+| HI    | Hawái: Cantidad de propiedades vendidas. | int |
+| IA    | Iowa: Cantidad de propiedades vendidas. | int |
+| ID    | Idaho: Cantidad de propiedades vendidas. | int |
+| IL    | Illinois: Cantidad de propiedades vendidas. | int |
+| IN    | Indiana: Cantidad de propiedades vendidas. | int |
+| KS    | Kansas: Cantidad de propiedades vendidas. | int |
+| KY    | Kentucky: Cantidad de propiedades vendidas. | int |
+| LA    | Luisiana: Cantidad de propiedades vendidas. | int |
+| MA    | Massachusetts: Cantidad de propiedades vendidas. | int |
+| MD    | Maryland: Cantidad de propiedades vendidas. | int |
+| MI    | Míchigan: Cantidad de propiedades vendidas. | int |
+| MN    | Minnesota: Cantidad de propiedades vendidas. | int |
+| MO    | Misuri: Cantidad de propiedades vendidas. | int |
+| NC    | Carolina del Norte: Cantidad de propiedades vendidas. | int |
+| NE    | Nebraska: Cantidad de propiedades vendidas. | int |
+| NM    | Nuevo México: Cantidad de propiedades vendidas. | int |
+| NV    | Nevada: Cantidad de propiedades vendidas. | int |
+| NY    | Nueva York: Cantidad de propiedades vendidas. | int |
+| OH    | Ohio: Cantidad de propiedades vendidas. | int |
+| OK    | Oklahoma: Cantidad de propiedades vendidas. | int |
+| OR    | Oregón: Cantidad de propiedades vendidas. | int |
+| PA    | Pensilvania: Cantidad de propiedades vendidas. | int |
+| RI    | Rhode Island: Cantidad de propiedades vendidas. | int |
+| SC    | Carolina del Sur: Cantidad de propiedades vendidas. | int |
+| TN    | Tennessee: Cantidad de propiedades vendidas. | int |
+| TX    | Texas: Cantidad de propiedades vendidas. | int |
+| UT    | Utah: Cantidad de propiedades vendidas. | int |
+| VA    | Virginia: Cantidad de propiedades vendidas. | int |
+| WA    | Washington: Cantidad de propiedades vendidas. | int |
+| WI    | Wisconsin: Cantidad de propiedades vendidas. | int |
+
+<br>
 
 # 2. Dataset "Houses_for_sale_processed.csv"
 
@@ -98,9 +100,11 @@ Nuestro objetivo es brindarte la claridad y la orientación necesarias para que 
 | primary             | Indica si esta es la lista principal de la propiedad.            | bool                  |
 | status              | Estado actual de la propiedad (vendida, en venta, pendiente, etc.). | str                 |
 
+<br>
+
 # 3. Dataset "Houses_sold_processed.csv"
 
-| Campo              | Descripción                                                                                   | Tipo de Datos en Python     |
+| Campo              | Descripción                                                                                   | Tipo de dato     |
 |--------------------|-----------------------------------------------------------------------------------------------|-----------------------------|
 | property_id        | Identificador único de la propiedad.                                                          | int                         |
 | lon                | Longitud geográfica de la ubicación de la propiedad.                                           | float                       |
