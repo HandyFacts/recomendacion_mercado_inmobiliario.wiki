@@ -125,7 +125,7 @@ carga incremental
 
 ## Video
 
-En el video a continuación, podrás observar cómo se activa la función del ETL al cargar un archivo en nuestro Data Lake. Como resultado de este proceso, los datos procesados se almacenan en nuestro Data Warehouse. Te invitamos a hacer clic en el logotipo de YouTube a continuación para visualizar la demostración.
+En el video a continuación, podrás observar cómo se activa la  al cargar incremental en nuestro airflow. Como resultado de este proceso, los datos procesados se almacenan en nuestro Data Warehouse. Te invitamos a hacer clic en el logotipo de YouTube a continuación para visualizar la demostración.
 
 <div align="center">
   
