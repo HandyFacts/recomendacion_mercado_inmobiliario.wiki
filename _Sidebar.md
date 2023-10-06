@@ -68,7 +68,20 @@
     - [2.2.2. Configuración inicial](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-stack-tecnologico-data-engineering#222-configuración-inicial)
     - [2.2.3. Uso básico](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-stack-tecnologico-data-engineering#223-uso-básico)
   - [2.3. Google Cloud Scheduler](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-stack-tecnologico-data-engineering#23-google-cloud-scheduler)
-  
+
+</details>
+
+<details>
+<summary>👇 Pipeline</summary>
+
+- [Tabla de contenidos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-pipelines#tabla-de-contenidos)
+- [1. Pipeline](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-pipelines#1-pipeline)
+- [2. Tecnologías](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-pipelines#2-tecnologías)
+- [3. Data Lake](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-pipelines#3-data-lake)
+- [4. Apache Airflow dentro de Cloud Composer](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-pipelines#4-apache-airflow-dentro-de-cloud-composer)
+- [5. Data Warehouse](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-pipelines#5-data-warehouse)
+- [6. carga incremental](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-pipelines#6-carga-incremental)
+
 </details>
 
 # 3. Data Scientist
