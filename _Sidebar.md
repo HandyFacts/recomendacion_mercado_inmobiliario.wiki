@@ -29,7 +29,11 @@
     - [4.3. Criterios de aceptación](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#43-criterios-de-aceptación)
     - [4.4. Restricciones](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#44-restricciones)
     - [4.5. Supuestos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#45-supuestos)
-  - [5. Indicadores de rendimiento (KPI's)](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#5-indicadores-de-rendimiento-kpis)
+- [5. Indicadores de rendimiento (KPI's)](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#5-indicadores-de-rendimiento-kpis)
+  - [5.1. Incremento del Rendimiento de Inversiones](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#51-incremento-del-rendimiento-de-inversiones)
+  - [5.2. Índice de Concentración de Cartera](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#52-índice-de-concentración-de-cartera)
+  - [5.3. Eficacia Media en Predicciones](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#53-eficacia-media-en-predicciones)
+  - [5.4. Índice de Retorno de Inversión (ROI) en Predicciones](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#54-índice-de-retorno-de-inversión-roi-en-predicciones)
 </details>
 
 <details>
