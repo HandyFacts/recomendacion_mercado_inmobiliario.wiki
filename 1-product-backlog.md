@@ -13,6 +13,10 @@
   - [4.4. Restricciones](#44-restricciones)
   - [4.5. Supuestos](#45-supuestos)
 - [5. Indicadores de rendimiento (KPI's)](#5-indicadores-de-rendimiento-kpis)
+  - [5.1. Incremento del Rendimiento de Inversiones](#51-incremento-del-rendimiento-de-inversiones)
+  - [5.2. Índice de Concentración de Cartera](#52-índice-de-concentración-de-cartera)
+  - [5.3. Eficacia Media en Predicciones](#53-eficacia-media-en-predicciones)
+  - [5.4. Índice de Retorno de Inversión (ROI) en Predicciones](#54-índice-de-retorno-de-inversión-roi-en-predicciones)
 
 
 # 1. Contexto
@@ -78,8 +82,7 @@ Brindar un servicio de asesoría inmobiliaria integral para ayudar al cliente a 
 
 # 5. Indicadores de rendimiento (KPI's)
 
-1. Incremento del Rendimiento de Inversiones:
-<br>
+## 5.1. Incremento del Rendimiento de Inversiones
 
    - **Objetivo**:
    Lograr un incremento del 10% en el rendimiento de las inversiones en comparación con el período de los 5 años anteriores a la contratación de los servicios de Handy Facts, considerando que el rendimiento previo no excedía el 5% de la inversión. El objetivo es superar significativamente el rendimiento histórico y generar un crecimiento sostenible en las inversiones.
@@ -89,8 +92,7 @@ Brindar un servicio de asesoría inmobiliaria integral para ayudar al cliente a 
    Aumento Porcentual = (Rendimiento Actual - Rendimiento Anterior) / Rendimiento Anterior * 100%
    <br>
 
-2. Índice de Concentración de Cartera:
-<br>
+## 5.2. Índice de Concentración de Cartera
 
    - **Objetivo**:
    Garantizar que el índice de concentración de la cartera se mantenga por debajo de 0.5 durante el período de contratación.
@@ -104,8 +106,7 @@ Brindar un servicio de asesoría inmobiliaria integral para ayudar al cliente a 
   Índice de Concentración por Estado = Valor de los Inmuebles en el Estado / Valor Total de la Cartera
   <br>
 
-3. Eficacia Media en Predicciones:
-<br>
+## 5.3. Eficacia Media en Predicciones
 
    - **Objetivo**:
    Garantizar una eficacia media en torno a 0.8. Este KPI evalúa la precisión del modelo al predecir el valor de venta de un inmueble en comparación con el valor real al que finalmente se vendió el inmueble.
@@ -119,8 +120,7 @@ Brindar un servicio de asesoría inmobiliaria integral para ayudar al cliente a 
    Eficacia Media = Sumatoria de Eficacia / Número de Observaciones
    <br>
 
-4. Índice de Retorno de Inversión (ROI) en Predicciones:
-<br>
+## 5.4. Índice de Retorno de Inversión (ROI) en Predicciones
 
    - **Objetivo**:
    Evaluar el valor generado por el modelo de predicción en comparación con los recursos invertidos en su desarrollo y mantenimiento.
