@@ -72,7 +72,7 @@
 </details>
 
 <details>
-<summary>👇 Pipeline</summary>
+<summary>👇 Pipelines</summary>
 
 - [Tabla de contenidos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-pipelines#tabla-de-contenidos)
 - [1. Pipeline](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-pipelines#1-pipeline)
