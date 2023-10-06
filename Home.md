@@ -46,7 +46,7 @@ Aquí encontrarás una vasta colección de recursos, tutoriales, guías y docume
 </details>
 
 <details>
-<summary>👇 Manual de buenas prácticas</summary>
+<summary>👇 Estándares de desarrollo</summary>
 
   - [Tabla de contenido](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-manual-de-buenas-practicas#tabla-de-contenido)
   - [1. Creación de Wikis](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-manual-de-buenas-practicas#1-creación-de-wikis)
