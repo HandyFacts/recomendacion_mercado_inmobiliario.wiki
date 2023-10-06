@@ -129,7 +129,8 @@ El componente central de nuestra estructura de datos es Cloud sql Posgres. Utili
 
 ![Datawerhouse](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/blob/main/src/logos/datawerhouse.png)
 
-## Video
+## carga incremental 
+Video
 
 En el video a continuación, podrás observar cómo se activa la  al cargar incremental en nuestro airflow. Como resultado de este proceso, los datos procesados se almacenan en nuestro Data Warehouse. Te invitamos a hacer clic en el logotipo de YouTube a continuación para visualizar la demostración.
 
