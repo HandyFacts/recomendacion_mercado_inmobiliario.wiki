@@ -81,7 +81,7 @@ Aquí encontrarás una vasta colección de recursos, tutoriales, guías y docume
 </details>
 
 <details>
-<summary>👇 Pipeline</summary>
+<summary>👇 Pipelines</summary>
 
 - [Tabla de contenidos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-pipelines#tabla-de-contenidos)
 - [1. Pipelines](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-pipelines#1-pipeline)
