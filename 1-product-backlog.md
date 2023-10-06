@@ -86,48 +86,39 @@ Brindar un servicio de asesoría inmobiliaria integral para ayudar al cliente a 
 
    - **Objetivo**:
    Lograr un incremento del 10% en el rendimiento de las inversiones en comparación con el período de los 5 años anteriores a la contratación de los servicios de Handy Facts, considerando que el rendimiento previo no excedía el 5% de la inversión. El objetivo es superar significativamente el rendimiento histórico y generar un crecimiento sostenible en las inversiones.
-  <br>
 
    - **Fórmula de aumento porcentual**:
    Aumento Porcentual = (Rendimiento Actual - Rendimiento Anterior) / Rendimiento Anterior * 100%
-   <br>
 
 ## 5.2. Índice de Concentración de Cartera
 
    - **Objetivo**:
    Garantizar que el índice de concentración de la cartera se mantenga por debajo de 0.5 durante el período de contratación.
-   <br>
 
    - **Fórmula para Índice de Concentración Cartera**:
    Índice de Concentración Cartera = Sumatoria de los Índices de Concentración por Estado / Número de Estados
-   <br>
 
    - **Fórmula para Índice de Concentración por Estado**:
   Índice de Concentración por Estado = Valor de los Inmuebles en el Estado / Valor Total de la Cartera
-  <br>
 
 ## 5.3. Eficacia Media en Predicciones
 
    - **Objetivo**:
    Garantizar una eficacia media en torno a 0.8. Este KPI evalúa la precisión del modelo al predecir el valor de venta de un inmueble en comparación con el valor real al que finalmente se vendió el inmueble.
-   <br>
 
    - **Fórmula para Eficacia por Transacción**:
    Eficacia por Transacción = (Valor Real de Venta - Valor Predicho por el Modelo) / Valor Real de Venta
-   <br>
 
    - **Fórmula para Eficacia Media**:
    Eficacia Media = Sumatoria de Eficacia / Número de Observaciones
-   <br>
+
 
 ## 5.4. Índice de Retorno de Inversión (ROI) en Predicciones
 
    - **Objetivo**:
    Evaluar el valor generado por el modelo de predicción en comparación con los recursos invertidos en su desarrollo y mantenimiento.
-   <br>
 
    - **Fórmula ROI**:
    ROI = (Beneficios Netos - Costos Totales) / Costos Totales * 100%
-   <br>
    
    - Mantener un ROI positivo indica rentabilidad.
