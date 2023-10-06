@@ -12,18 +12,17 @@
 # 1. Conceptos asociados
 El proyecto se desarrollará bajo una metodología de trabajo SCRUM
 
-- **Product Owner**: Carolina Villarraga Morales
-- **Scrum Master**: Andrés Laurizi
-- **Sprint Planning Meet**: El día viernes en la tarde el "team developer" se reúne para revisar el cronograma del Sprint de la siguiente semana
-- **Daily Scrum**: Lunes a Viernes: 11am. Reunion del "team developer" con el "scrum master" para revisar objetivos diarios
-- **Sprint Review**: Día viernes 11am. Se reúne el "team developer" con la "product owner" y el "scrum master" para presentar el avance del producto en una DEMO.
-- **Sprint Responsive**: Día viernes. Se reúne el "scrum master" con el "team developer" para analizar y proponer en equipo mejoras de trabajo para futuros sprint.
-- **Product Backlog**: Se definde dentro de una wiki con este nombre la cuál contiene los siguientes aspectos para el proyecto:
-  - Contexto
-  - Propuesta
-  - Objetivos
-  - Alcance
-  - KPIs
+
+| **ITEM**               | **CONCEPTO**                   | **DESCRIPCIÓN**                                                                                           |
+|-----------------------|------------------------------|-----------------------------------------------------------------------------------------------------------|
+| Product Owner         | Carolina Villarraga Morales  |                                                                                                           |
+| Scrum Master          | Andrés Laurizi               |                                                                                                           |
+| Sprint Planning Meet  | Viernes por la tarde         | El "team developer" se reúne para revisar el cronograma del Sprint de la siguiente semana.            |
+| Daily Scrum           | Lunes a Viernes: 11am       | Reunión del "team developer" con el "scrum master" para revisar objetivos diarios.                      |
+| Sprint Review         | Viernes a las 11am           | Se reúne el "team developer" con la "product owner" y el "scrum master" para presentar el avance en una DEMO. |
+| Sprint Retro          | Viernes                       | El "scrum master" se reúne con el "team developer" para analizar y proponer mejoras de trabajo para futuros sprints. |
+| Product Backlog       |                          Contexto, propuesta, objetivos, alcance, KPIs    | Se define en una wiki con el nombre "Product Backlog" y contiene los siguientes aspectos para el proyecto |                                                                                                      |
+
 <br>
 
 ![metodologia](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/assets/128756948/dbe46fdd-9205-4480-9643-cbfc1b82fc52)
