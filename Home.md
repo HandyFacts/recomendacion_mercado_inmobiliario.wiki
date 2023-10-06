@@ -123,6 +123,12 @@ Escalabilidad y optimización: A medida que tu proceso de automatización crece,
 
 carga incremental
 
+## Data Warehouse
+
+El componente central de nuestra estructura de datos es Cloud sql Posgres. Utilizamos Posgres como nuestro Data Warehouse, donde se almacenan y gestionan todos los datos procesados después del ETL. Esta plataforma escalable y de alto rendimiento nos permite ejecutar consultas complejas y obtener resultados rápidos, lo que facilita la extracción de información valiosa.
+
+![Datawerhouse](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/blob/main/src/logos/datawerhouse.png)
+
 ## Video
 
 En el video a continuación, podrás observar cómo se activa la  al cargar incremental en nuestro airflow. Como resultado de este proceso, los datos procesados se almacenan en nuestro Data Warehouse. Te invitamos a hacer clic en el logotipo de YouTube a continuación para visualizar la demostración.
@@ -132,14 +138,6 @@ En el video a continuación, podrás observar cómo se activa la  al cargar incr
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://youtu.be/h3lyDb4eENY)
   
 </div>
-
-
-
-## Data Warehouse
-
-El componente central de nuestra estructura de datos es Cloud sql Posgres. Utilizamos Posgres como nuestro Data Warehouse, donde se almacenan y gestionan todos los datos procesados después del ETL. Esta plataforma escalable y de alto rendimiento nos permite ejecutar consultas complejas y obtener resultados rápidos, lo que facilita la extracción de información valiosa.
-
-![Datawerhouse](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/blob/main/src/logos/datawerhouse.png)
 
 # 3. Data Scientist
 
