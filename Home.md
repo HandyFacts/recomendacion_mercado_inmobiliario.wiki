@@ -122,7 +122,17 @@ Escalabilidad y optimización: A medida que tu proceso de automatización crece,
 ![cfuncpng](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/blob/main/src/logos/dag_etl.png)
 
 carga incremental
-![carga incremental](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/blob/main/data_engineering/Video%20de%20WhatsApp%202023-10-06%20a%20las%2006.20.44_1b728bac.mp4)
+
+## Video
+
+En el video a continuación, podrás observar cómo se activa la función del ETL al cargar un archivo en nuestro Data Lake. Como resultado de este proceso, los datos procesados se almacenan en nuestro Data Warehouse. Te invitamos a hacer clic en el logotipo de YouTube a continuación para visualizar la demostración.
+
+<div align="center">
+  
+[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://youtu.be/h3lyDb4eENY)
+  
+</div>
+
 
 
 ## Data Warehouse
