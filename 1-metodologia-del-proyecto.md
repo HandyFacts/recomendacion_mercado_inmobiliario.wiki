@@ -25,6 +25,8 @@ El proyecto se desarrollará bajo una metodología de trabajo SCRUM
   - Alcance
   - KPIs
 <br>
+![metodologia](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/assets/128756948/def4331a-22e4-4c85-9e70-3a7cb47ccac3)
+<br>
 
 # 2. Team Developer
 
