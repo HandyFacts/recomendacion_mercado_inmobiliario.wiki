@@ -129,7 +129,9 @@ Aquí encontrarás una vasta colección de recursos, tutoriales, guías y docume
 </details>
 
 <details>
-<summary>👇 Pipelines alimentacion DW</summary>
+<summary>
+👇 Pipelines alimentacion DW
+</summary>
 
 - [1. Pipeline](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-pipelines#1-pipeline)
 - [2. Tecnologías](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-pipelines#2-tecnologías)
