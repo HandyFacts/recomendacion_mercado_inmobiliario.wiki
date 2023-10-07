@@ -60,14 +60,12 @@ Brindar un servicio de asesoría inmobiliaria integral para ayudar al cliente a 
 
 1. Mostrar en la web las 3 propiedades destacadas de la semana segun el mayor retorno calculado actual sin tener en cuenta el precio.  
     - NOTA: retorno = resta entre el valor estimado por el modelo y el valor real de la propiedad.
-    <br>
 
 2. Mostrar en la web el porcentaje calculado de retorno en 5 años basados en la proyeccion de incremento de la demanda.
    - NOTA 1: input pagina = caracteristicas casa
     - NOTA 2: output pagina = precio estimado actual + precio estimado actual * factor incremento debido a la demanda
     - NOTA 3: precio estimado = precio calculado por el modelo segun las caracteristicas de la propiedad y la tendencia actual del mercado.
     - NOTA 4: tendencia del mercado = tendencia de demanda del mercado en cuanto a la compra de propiedades
-    <br>
 
 3. Mostrar en la web las 3 propiedades destacadas disponibles de acuerdo a los criterios de busqueda.
 
