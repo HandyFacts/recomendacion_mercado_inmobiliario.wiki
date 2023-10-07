@@ -13,7 +13,7 @@
   - [4.4. Restricciones](#44-restricciones)
   - [4.5. Supuestos](#45-supuestos)
 - [5. Modelos propuestos de ML](#5-modelos-propuestos-de-ml)
-  - [5.1. Modelo 1: Modelo de proyección de tendencia](#51-modelo-1-modelo-de-proyección-de-tendencia)
+  - [5.1. Modelo 1: Tendencia de la demanda](#51-modelo-1-tendencia-de-la-demanda)
   - [5.2. Modelo 2: Sistema de recomendación de propiedades](#52-modelo-2-sistema-de-recomendación-de-propiedades)
 - [6. Indicadores de rendimiento (KPI's)](#6-indicadores-de-rendimiento-kpis)
   - [6.1. KPI 1: Incremento del Rendimiento de Inversiones](#61-kpi-1-incremento-del-rendimiento-de-inversiones)
@@ -90,7 +90,7 @@ Brindar un servicio de asesoría inmobiliaria integral para ayudar al cliente a 
 - El contrato que se tenga con esa persona tendrá las siguientes características: el contrato es por tiempo de servicio y no será por consulta ni por número de propiedades sugeridas.
 
 # 5. Modelos propuestos de ML
-## 5.1. Modelo 1: Modelo de proyección de tendencia
+## 5.1. Modelo 1: Tendencia de la demanda
 
 Analiza el historial de demanda, que se refiere a la cantidad de ventas en el pasado, y utiliza esta información para proyectar la tendencia de demanda futura a lo largo de los próximos 5 años.
 
