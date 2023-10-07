@@ -50,8 +50,6 @@ Escalabilidad y optimización: A medida que tu proceso de automatización crece,
 
 ![cfuncpng](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/blob/main/src/logos/dag_etl.png)
 
-carga incremental
-
 ## 5. Data Warehouse
 
 El componente central de nuestra estructura de datos es Cloud sql Posgres. Utilizamos Posgres como nuestro Data Warehouse, donde se almacenan y gestionan todos los datos procesados después del ETL. Esta plataforma escalable y de alto rendimiento nos permite ejecutar consultas complejas y obtener resultados rápidos, lo que facilita la extracción de información valiosa.
