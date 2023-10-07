@@ -1,71 +1,39 @@
-# CONTEXTO
+# Short Description
 
-USA Housing Market
+Ofrecemos asesoría inmobiliaria completa para inversiones rentables, identificando características deseadas y seleccionando propiedades con potencial de revalorización. Nuestro objetivo: facilitar inversiones acertadas en el mercado inmobiliario de EE. UU.
 
----
+# Tabla de contenidos
 
-# PROPUESTA
+- [Short Description](#short-description)
+- [Tabla de contenidos](#tabla-de-contenidos)
+- [1. Contexto](#1-contexto)
+- [2. Propuesta](#2-propuesta)
+- [3. Objetivos](#3-objetivos)
+  - [3.1. Objetivo General](#31-objetivo-general)
+  - [3.2. Objetivos específicos](#32-objetivos-específicos)
 
-Hacer un análisis donde se determine si la situación inmobiliaria de USA se encuentra entrando en un período recesivo (no es condición necesaria tomar datos hasta 2022, se pueden tomar otros intervalos sin ningún problema). En caso de que efectivamente sea el caso, dar las recomendaciones pertinentes que crean, siempre basadas y respaldadas en los datos que pudieron recabar.
 
-Spoiler Alert: si determinan que la economía tiene una etapa recesiva, puede ser también una estrategia adecuada invertir más en inmuebles.
+# 1. Contexto
 
----
+El mercado inmobiliario residencial en los Estados Unidos tiene un valor estimado de USD 2.53 mil millones en 2023, y se espera que alcance los USD 2.80 mil millones para 2028, con un crecimiento anual del 2.04% del 2023-2028. Esta cifra resalta la dinámica y la importancia económica del sector en el país. 
 
-# MARCO DE TRABAJO SCRUM
 
-[https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Marco-de-trabajo](url)
+# 2. Propuesta
 
-[https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Marco-de-trabajo-SCRUM](url)
+Nuestro trabajo es dar un servicio integral de asesoría inmobiliaria para ayudar a los clientes a tomar decisiones de inversión adecuadas y rentables, identificando características deseadas, evaluando el mercado y seleccionando inmuebles con potencial de revalorización. Se utilizará una metodología eficiente y se contarán con los recursos necesarios.
 
-- **Product Owner**: Carolina Villarraga Morales
-- **Scrum Master**: Andrés Laurizi
-- **Team Developer**: Yulied Pardo (Data Engineer), Lucas Silva (Data Engineer), Berenisse de la cruz (Data Scientist), Adrian Leon (Data Scientist), Iván Rojas (Data Analyst)
-- **Sprint Planning Meet**: Lunes
-- **Daily Scrum**: L-V: 11am.
-- **Sprint Review**: Viernes (DEMO)
-- **Sprint Responsive**: Viernes.
 
----
+# 3. Objetivos
 
-# **TEAM DEVELOPER**
+## 3.1. Objetivo General
 
-[https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Responsabilidades-del-equipo-de-Data](url)
+Brindar un servicio de asesoría inmobiliaria integral para ayudar al cliente a realizar inversiones adecuadas y rentables, basadas en la identificación de las características deseadas por el cliente, la evaluación del mercado inmobiliario en Estados Unidos y la selección de inmuebles con potencial de revalorización.
 
-| **DEVELOPER** | **ROL** | **USUARIO GITHUB** | **LINK GITHUB** |**EMAIL** | 
-|--------|--------|--------|--------|--------|
-| Yulied Parco Benavides | Data Engineer | Yuliedpardo | https://github.com/Yuliedpardo | yuliedpro1993@gmail.com |
-| Lucas Silva Gomez | Data Engineer | LucasAugusto-py | https://github.com/LucasAugusto-py | lucasaugustosilvagomez@gmail.com |
-| Berenisse de la cruz | Data Scientist | bere44 | https://github.com/bere44 | berenissedelacruz@gmail.com |
-| Adrian Leon Garcia | Data Scientist | Aalg26 | https://github.com/Aalg26 | adrian2012011@gmail.com |
-| Iván Rojas Gallego | Data Analyst | idaroga | https://github.com/idaroga | idaroga@gmail.com |
+## 3.2. Objetivos específicos
 
----
-
-# PRODUCT BACKLOG
-
-## Objetivo principal:
-Definir si se está entrando en una etapa recesiva
-
-## Objetivos específicos:
-
-1. Buscar indicadores que determinen, dada información de años anteriores, si se está en una situación recesiva
-> - Disminución en los precios de la vivienda
-> - Aumento en la tasa de morosidad y ejecuciones hipotecarias
-> - Caída en la construcción de viviendas
-> - Menor actividad en el sector inmobiliario (actividad: compra, ventas y alquileres)
-> - Mayor disponibilidad de propiedades en el mercado (mayor oferta que demanda de propiedades > - para compra, venta o alquiler)
-> - Aumento de tasas de interés
-> - Indicadores económicos (cuales y cómo se comportan)
-
-2. Predicción de la Demanda: Utilizar datos históricos para predecir la demanda futura de alquileres en diferentes áreas. Puede ayudar a los inversores a tomar decisiones sobre la adquisición de nuevas propiedades.
-> - Modelado de ML
-
-3. Evaluación de Riesgos: Desarrollar un modelo de evaluación de riesgos que considere factores como la ubicación, el tipo de propiedad y las tendencias económicas para evaluar el riesgo asociado con una inversión inmobiliaria.
-> - Modelado de ML
-
----
-
-## Alcance del proyecto
-
-[https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/Alcance-del-proyecto](url)
+- Identificar las características más relevantes deseadas por el cliente para un inmueble, como tamaño, ubicación, número de habitaciones, etc.
+- Evaluar el mercado inmobiliario en Estados Unidos: estudiar las tendencias, la oferta y la demanda, los precios, los tipos de propiedades disponibles, las ubicaciones.
+- Identificar y seleccionar inmuebles que tengan un alto potencial de revalorización
+- Presentar al cliente el listado de recomendados, resaltando tanto sus características relevantes como su valor real de mercado.
+- Desarrollar una metodología de trabajo eficiente con cronograma, distribución de tareas y responsabilidades claras para asegurar la ejecución efectiva del proyecto de asesoría inmobiliaria.
+- Obtener los recursos necesarios para llevar a cabo la asesoría inmobiliaria, garantizando que se cuente con los medios y herramientas adecuados.

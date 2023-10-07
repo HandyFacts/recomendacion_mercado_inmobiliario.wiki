@@ -7,48 +7,28 @@ Aquí encontrarás una vasta colección de recursos, tutoriales, guías y docume
 ¡Únete a nosotros en esta emocionante aventura de descubrimiento y colaboración! Siéntete libre de contribuir, editar y compartir tus conocimientos con nuestra comunidad de apasionados por los datos. Juntos, trabajaremos para impulsar la innovación y el éxito en el mundo de los datos.
 
 ¡Comencemos a explorar el vasto universo de los datos juntos!
-<br>
 
-# 1. Marco inicial
-
+# Tabla de contenidos
+## 1. Gestión del proyecto
 <details>
-<summary>👇 Metodología del proyecto</summary>
+<summary>
+👇 Metodología
+</summary>
 
-  - [Tabla de contenido](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-metodologia-del-proyecto#tabla-de-contenido)
   - [1. Conceptos asociados](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-metodologia-del-proyecto#1-conceptos-asociados)
   - [2. Team Developer](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-metodologia-del-proyecto#2-team-developer)
   - [3. Responsabilidades](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-metodologia-del-proyecto#3-responsabilidades)
     - [3.1. Equipo de Data Engineering](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-metodologia-del-proyecto#31-equipo-de-data-engineering)
     - [3.2. Equipo de Data Science](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-metodologia-del-proyecto#32-equipo-de-data-science)
     - [3.3. Equipo de Data Analysis](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-metodologia-del-proyecto#33-equipo-de-data-analysis)
+
 </details>
 
 <details>
-<summary>👇 Product Backlog</summary>
+<summary>
+👇 Estándares de desarrollo
+</summary>
 
-  - [Tabla de contenidos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#tabla-de-contenidos)
-  - [1. Contexto](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#1-contexto)
-  - [2. Propuesta](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#2-propuesta)
-  - [3. Objetivos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#3-objetivos)
-    - [3.1. Objetivo General](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#31-objetivo-general)
-    - [3.2. Objetivos específicos](#32-objetivos-específicos)
-  - [4. Alcance](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#4-alcance)
-    - [4.1. Entregables](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#41-entregables)
-    - [4.2. Características de los entregables](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#42-características-de-los-entregables)
-    - [4.3. Criterios de aceptación](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#43-criterios-de-aceptación)
-    - [4.4. Restricciones](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#44-restricciones)
-    - [4.5. Supuestos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#45-supuestos)
-- [5. Indicadores de rendimiento (KPI's)](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#5-indicadores-de-rendimiento-kpis)
-  - [5.1. Incremento del Rendimiento de Inversiones](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#51-incremento-del-rendimiento-de-inversiones)
-  - [5.2. Índice de Concentración de Cartera](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#52-índice-de-concentración-de-cartera)
-  - [5.3. Eficacia Media en Predicciones](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#53-eficacia-media-en-predicciones)
-  - [5.4. Índice de Retorno de Inversión (ROI) en Predicciones](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#54-índice-de-retorno-de-inversión-roi-en-predicciones)
-</details>
-
-<details>
-<summary>👇 Estándares de desarrollo</summary>
-
-  - [Tabla de contenido](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-manual-de-buenas-practicas#tabla-de-contenido)
   - [1. Creación de Wikis](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-manual-de-buenas-practicas#1-creación-de-wikis)
   - [2. Nomenclatura para nombres](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-manual-de-buenas-practicas#2-nomenclatura-para-nombres)
   - [3. Creación y asignación de ramas](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-manual-de-buenas-practicas#3-creación-y-asignación-de-ramas)
@@ -56,14 +36,43 @@ Aquí encontrarás una vasta colección de recursos, tutoriales, guías y docume
   - [5. Creación de pull request](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-manual-de-buenas-practicas#5-creación-de-pull-request)
     - [5.1. De la rama personal a la rama del equipo](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-manual-de-buenas-practicas#51-de-la-rama-personal-a-la-rama-del-equipo)
     - [5.2. De la rama del equipo a la rama principal](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-manual-de-buenas-practicas#52-de-la-rama-del-equipo-a-la-rama-principal)
+
 </details>
 
-# 2. Data Engineer
+<details>
+<summary>
+👇 Product Backlog
+</summary>
+
+  - [1. Contexto](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#1-contexto)
+  - [2. Propuesta](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#2-propuesta)
+  - [3. Objetivos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#3-objetivos)
+    - [3.1. Objetivo General](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#31-objetivo-general)
+    - [3.2. Objetivos específicos](#32-objetivos-específicos)
+  - [4. Alcance](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#4-alcance)
+    - [4.1. Entregables](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#41-entregables)
+    - [4.2. Funcionalidades de los entregables](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlo#42-funcionalidades-de-los-entregables)
+    - [4.3. Criterios de aceptación](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#43-criterios-de-aceptación)
+    - [4.4. Restricciones](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#44-restricciones)
+    - [4.5. Supuestos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#45-supuestos)
+- [5. Modelos propuestos de ML](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#5-modelos-propuestos-de-ml)
+  - [5.1. Modelo 1: Modelo de proyección de tendencia](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#51-modelo-de-proyección-de-tendencia)
+  - [5.2. Modelo 2: Sistema de recomendación de propiedades](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#52-sistema-de-recomendación-de-propiedades)
+- [6. Indicadores de rendimiento (KPI's)](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#5-indicadores-de-rendimiento-kpis)
+  - [6.1. KPI 1: Incremento del Rendimiento de Inversiones](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#51-incremento-del-rendimiento-de-inversiones)
+  - [6.2. KPI 2: Índice de Concentración de Cartera](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#52-índice-de-concentración-de-cartera)
+  - [6.3. KPI 3: Eficacia Media en Predicciones](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#53-eficacia-media-en-predicciones)
+  - [6.4. KPI 4: Índice de Retorno de Inversión (ROI) en Predicciones](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/1-product-backlog#54-índice-de-retorno-de-inversión-roi-en-predicciones)
+
+</details>
+
+## 2. Tecnología y herramientas
 
 <details>
-<summary>👇 Stack Tecnológico</summary>
+<summary>
+👇 Stack Tecnológico Data Engineering
+</summary>
 
-- [Tabla de contenidos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-stack-tecnologico-data-engineering#tabla-de-contenidos)
 - [1. Back-end y Front-end](#1-stack-tecnológico-back-end-y-front-end)
   - [1.1. Back-end](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-stack-tecnologico-data-engineering#11-back-end)
   - [1.2. Front-end](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-stack-tecnologico-data-engineering#12-front-end)
@@ -77,28 +86,14 @@ Aquí encontrarás una vasta colección de recursos, tutoriales, guías y docume
     - [2.2.2. Configuración inicial](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-stack-tecnologico-data-engineering#222-configuración-inicial)
     - [2.2.3. Uso básico](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-stack-tecnologico-data-engineering#223-uso-básico)
   - [2.3. Google Cloud Scheduler](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-stack-tecnologico-data-engineering#23-google-cloud-scheduler)
-  
-</details>
-
-<details>
-<summary>👇 Pipelines</summary>
-
-- [Tabla de contenidos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-pipelines#tabla-de-contenidos)
-- [1. Pipelines](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-pipelines#1-pipeline)
-- [2. Tecnologías](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-pipelines#2-tecnologías)
-- [3. Data Lake](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-pipelines#3-data-lake)
-- [4. Apache Airflow dentro de Cloud Composer](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-pipelines#4-apache-airflow-dentro-de-cloud-composer)
-- [5. Data Warehouse](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-pipelines#5-data-warehouse)
-- [6. carga incremental](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-pipelines#6-carga-incremental)
 
 </details>
 
-# 3. Data Scientist
-
 <details>
-<summary>👇 Stack Tecnológico</summary>
+<summary>
+👇 Stack Tecnológico Data Science
+</summary>
 
-- [Tabla de contenidos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-stack-tecnologico-data-science#tabla-de-contenidos)
 - [1. Lenguaje de Programación](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-stack-tecnologico-data-science#1-lenguaje-de-programación)
 - [2. Bibliotecas Principales](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-stack-tecnologico-data-science#2-bibliotecas-principales)
   - [2.1. Scikit-Learn](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-stack-tecnologico-data-science#21-scikit-learn)
@@ -119,12 +114,11 @@ Aquí encontrarás una vasta colección de recursos, tutoriales, guías y docume
 
 </details>
 
-# 4. Data Analyst
-
 <details>
-<summary>👇 Stack Tecnológico</summary>
+<summary>
+👇 Stack Tecnológico Data Analytics
+</summary>
 
-- [Tabla de contenidos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-stack-tecnologico-data-analysis#tabla-de-contenidos)
 - [1. Lenguaje de Programación - Python](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-stack-tecnologico-data-analysis#1-lenguaje-de-programación---python)
 - [2. Entorno Interactivo - Jupyter Notebook](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-stack-tecnologico-data-analysis#2-entorno-interactivo---jupyter-notebook)
 - [3. Herramienta de Visualización - Power BI](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-stack-tecnologico-data-analysis#3-herramienta-de-visualización---power-bi)
@@ -135,22 +129,35 @@ Aquí encontrarás una vasta colección de recursos, tutoriales, guías y docume
 </details>
 
 <details>
-<summary>👇 Diccionario de datos</summary>
+<summary>👇 Pipelines alimentacion DW</summary>
 
-- [Tabla de contenidos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-diccionario-de-datos#tabla-de-contenidos)
-- [Bienvenida](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-diccionario-de-datos#bienvenida)
+- [1. Pipeline](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-pipelines#1-pipeline)
+- [2. Tecnologías](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-pipelines#2-tecnologías)
+- [3. Data Lake](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-pipelines#3-data-lake)
+- [4. Apache Airflow dentro de Cloud Composer](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-pipelines#4-apache-airflow-dentro-de-cloud-composer)
+- [5. Data Warehouse](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-pipelines#5-data-warehouse)
+- [6. carga incremental](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/2-pipelines#6-carga-incremental)
+
+</details>
+
+<details>
+<summary>
+👇 Diccionario de datos
+</summary>
+
 - [1. Dataset "demanda\_dataset.csv"](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-diccionario-de-datos#1-dataset-demanda_datasetcsv)
 - [2. Dataset "Houses\_for\_sale\_processed.csv"](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-diccionario-de-datos#2-dataset-houses_for_sale_processedcsv)
 - [3. Dataset "Houses\_sold\_processed.csv"](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-diccionario-de-datos#3-dataset-houses_sold_processedcsv)
 
 </details>
 
-# 5. Conceptos clave
+## 3. Glosario
 
 <details>
-<summary>👇 Conceptos</summary>
+<summary>
+👇 Tabla de contenidos
+</summary>
 
-- [Tabla de contenidos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#tabla-de-contenidos)
 - [1. Qué es una metodología de trabajo?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#1-qué-es-una-metodología-de-trabajo)
 - [2. Qué es Scrum?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#2-qué-es-scrum)
 - [3. Qué es un stack tecnológico?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#3-qué-es-un-stack-tecnológico)
@@ -162,4 +169,4 @@ Aquí encontrarás una vasta colección de recursos, tutoriales, guías y docume
 - [8. Cuál es la estructura del README de un repositorio?](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#8-cuál-es-la-estructura-del-readme-de-un-repositorio)
 - [9. En qué consiste un proceso de ETL (Extract, Transform, Load)](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/5-conceptos-generales#9-en-qué-consiste-un-proceso-de-etl-extract-transform-load)
 
-  </details>
+</details>
