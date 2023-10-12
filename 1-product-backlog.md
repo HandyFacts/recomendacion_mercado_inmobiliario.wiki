@@ -62,7 +62,7 @@ Brindar un servicio de asesoría inmobiliaria integral para ayudar al cliente a 
 
     - Nota: retorno = resta entre el valor estimado por el modelo y el valor real de la propiedad.
 
-2. En el sitio web, exhibiremos los estados que presentan las proyecciones más prometedoras en cuanto al aumento previsto en la demanda durante los 
+2. Exhibir los estados que presentan las proyecciones más prometedoras en cuanto al aumento previsto en la demanda durante los 
 próximos 5 años.
 
     - Nota: Esta funcionalidad orientará al cliente en la toma de decisiones para optimizar la gestión de su capital.
