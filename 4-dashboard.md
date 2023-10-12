@@ -1,7 +1,7 @@
 # Tabla de contenidos
 - [Tabla de contenidos](#tabla-de-contenidos)
 - [1. Dashboard](#1-dashboard)
-  - [1.1. Conexión (pipeline)](#11-conexión-pipeline)
+  - [1.1. Pipeline](#11-pipeline)
   - [1.2. Cloud SQL](#12-cloud-sql)
   - [1.3. BigQuery](#13-bigquery)
   - [1.4. Looker Studio](#14-looker-studio)
@@ -9,7 +9,7 @@
 
 # 1. Dashboard
 
-## 1.1. Conexión (pipeline)
+## 1.1. Pipeline
 
 La conexión entre Cloud SQL y Looker Studio a través de BigQuery es una integración que permite a las organizaciones analizar y visualizar datos almacenados en Cloud SQL utilizando Looker, una plataforma de inteligencia empresarial y análisis de datos.
 
