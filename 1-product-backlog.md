@@ -59,10 +59,10 @@ Brindar un servicio de asesoría inmobiliaria integral para ayudar al cliente a 
 ## 4.2. Funcionalidades de los entregables
 
 1. Mostrar en la web las 3 propiedades destacadas de la semana segun el mayor retorno calculado actual sin tener en cuenta el precio.  
-    - NOTA: retorno = resta entre el valor estimado por el modelo y el valor real de la propiedad.
+    - Nota: retorno = resta entre el valor estimado por el modelo y el valor real de la propiedad.
 
-2.En el sitio web, exhibiremos los estados que presentan las proyecciones más prometedoras en cuanto al aumento previsto en la demanda durante los próximos 5 años.
-
+2.En el sitio web, exhibiremos los estados que presentan las proyecciones más prometedoras en cuanto al aumento previsto en la demanda durante los 
+próximos 5 años.
     - Nota: Esta funcionalidad orientará al cliente en la toma de decisiones para optimizar la gestión de su capital.
 
 3. Mostrar en la web las 3 propiedades destacadas disponibles de acuerdo a los criterios de busqueda.
