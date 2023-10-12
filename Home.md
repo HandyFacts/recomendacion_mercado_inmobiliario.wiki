@@ -158,13 +158,15 @@ Aquí encontrarás una vasta colección de recursos, tutoriales, guías y docume
 👇 Dashboard
 </summary>
 
-- [Tabla de contenidos](#tabla-de-contenidos)
-- [1. Dashboard](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-dashboard#1-dashboard)
-  - [1.1. Pipeline](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-dashboard#11-pipeline)
-  - [1.2. Cloud SQL](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-dashboard#12-cloud-sql)
-  - [1.3. BigQuery](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-dashboard#13-bigquery)
-  - [1.4. Looker Studio](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-dashboard#14-looker-studio)
-- [2. Tablero de control](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-dashboard#2-tablero-de-control)
+- [Tabla de contenidos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-dashboard#tabla-de-contenidos)
+- [1. Pipeline](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-dashboard#1-pipeline)
+  - [1.1. Cloud SQL](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-dashboard#11-cloud-sql)
+  - [1.2. BigQuery](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-dashboard#12-bigquery)
+  - [1.3. Looker Studio](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-dashboard#13-looker-studio)
+- [2. Automatización](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-dashboard#2-automatización)
+  - [2.1. Bigquery](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-dashboard#21-bigquery)
+  - [2.2. Looker Studio](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-dashboard#22-looker-studio)
+- [3. Dashboard](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-dashboard#3-dashboard)
 
 </details>
 
