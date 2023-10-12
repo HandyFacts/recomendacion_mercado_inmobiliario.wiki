@@ -47,6 +47,8 @@ Looker es una plataforma de inteligencia empresarial que permite a los usuarios 
 
 ![image](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/assets/128756948/02e233a4-ca0a-4d19-b218-b697a675e07e)
 
+![image](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/assets/128756948/70627cd5-7d6f-491b-b77b-110f9fb431cc)
+
 # 2. Tablero de control
 
 ![image](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/assets/128756948/c810f611-831e-47df-a696-bd16b694b54a)
