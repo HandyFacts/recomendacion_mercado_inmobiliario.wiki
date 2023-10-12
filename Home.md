@@ -153,6 +153,44 @@ Aquí encontrarás una vasta colección de recursos, tutoriales, guías y docume
 
 </details>
 
+<details>
+<summary>
+👇 Dashboard
+</summary>
+
+- [Tabla de contenidos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-dashboard#tabla-de-contenidos)
+  - [1. Gestión del proyecto](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-dashboard#1-gestión-del-proyecto)
+  - [2. Tecnología y herramientas](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-dashboard#2-tecnología-y-herramientas)
+  - [3. Glosario](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-dashboard#3-glosario)
+
+</details>
+
+<details>
+<summary>
+👇 Modelos de ML
+</summary>
+
+- [Tabla de contenidos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-modelos#tabla-de-contenidos)
+- [1. Modelo 1: Predicción de la demanda](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-modelos#1-modelo-1-predicción-de-la-demanda)
+  - [1.1. Metodología](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-modelos#11-metodología)
+    - [1.1.1. Origen de los Datos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-modelos#111-origen-de-los-datos)
+    - [1.1.2. Construcción del Conjunto de Datos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-modelos#112-construcción-del-conjunto-de-datos)
+    - [1.1.3. Entrenamiento del Modelo](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-modelos#113-entrenamiento-del-modelo)
+  - [1.2. Uso del Modelo](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-modelos#12-uso-del-modelo)
+  - [1.3. Requisitos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-modelos#13-requisitos)
+- [2. Modelo 2: Predicción de Precios de Inmuebles](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-modelos#2-modelo-2-predicción-de-precios-de-inmuebles)
+  - [2.1. Metodología](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-modelos#21-metodología)
+    - [2.1.1. Origen de los Datos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-modelos#211-origen-de-los-datos)
+    - [2.1.2. Construcción del Conjunto de Datos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-modelos#212-construcción-del-conjunto-de-datos)
+    - [2.1.3. Entrenamiento del Modelo](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-modelos#213-entrenamiento-del-modelo)
+  - [2.2. Uso del Modelo](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-modelos#22-uso-del-modelo)
+  - [2.3. Requisitos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-modelos#23-requisitos)
+  - [2.4. Ejemplo de Uso](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-modelos#24-ejemplo-de-uso)
+  - [2.5. Contribuciones](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/3-modelos#25-contribuciones)
+
+</details>
+
+
 ## 3. Glosario
 
 <details>
