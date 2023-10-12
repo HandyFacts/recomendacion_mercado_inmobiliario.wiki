@@ -76,4 +76,42 @@ Si desea contribuir a este proyecto, le animamos a realizar cambios y mejoras. P
 
 
 
+## Modelo 2: Predicción de la demanda de la cantidad de propiedades
+
+El modelo de predicción de la demanda tiene como objetivo estimar la cantidad de inmuebles que se comprarán en un período de 5 años. Para lograr esto, se utilizó el método autoarima para darle estacionalidad a los datos, ya que se encontró que no eran estacionales. Esta técnica nos ayudó a encontrar el modelo que mejor se ajusta a los datos del conjunto de datos.
+
+## Metodología
+
+### Origen de los Datos
+
+Los datos utilizados fueron extraídos de la página web Zillow (https://www.zillow.com/research/data/). Estos datos están disponibles para estudiantes e investigadores, y el conjunto de datos utilizado proporciona una estimación del número de propiedades únicas vendidas durante el mes, teniendo en cuenta la latencia entre el momento en que se realizan las ventas y el momento en que se informan. Esto representa una aproximación de la demanda real o las ventas reales aproximadas de casas por estado en EEUU.
+
+### Construcción del Conjunto de Datos
+
+Se realizaron algunos cambios mínimos en los datos encontrados, como la eliminación de columnas que no se utilizarían y la transformación de la forma en que se presentan las fechas, convirtiéndolas en filas para facilitar el uso del modelo de predicción. Además, se ajustó el formato de la columna de fechas para facilitar su procesamiento.
+
+### Entrenamiento del Modelo
+
+Una vez que los datos estuvieron limpios, se procedió a:
+
+- Escalar los datos.
+- Dividir los datos en conjuntos de entrenamiento y prueba.
+- Evaluar la estacionalidad de los datos.
+- Buscar el modelo más adecuado utilizando métricas de rendimiento.
+- Utilizar el modelo SARIMAX para entrenar los datos de entrenamiento.
+- Evaluar el modelo utilizando los datos de prueba.
+
+## Uso del Modelo
+
+Después de evaluar los datos, el modelo se puede utilizar para realizar predicciones de la demanda futura en un período de 5 años. Estas predicciones se guardarán en un archivo CSV para su posterior análisis de datos.
+
+## Requisitos
+
+Asegúrese de tener instaladas las siguientes bibliotecas y dependencias en su entorno de desarrollo:
+
+- Python 3.x
+- Bibliotecas de ciencia de datos como pandas, numpy, statsmodels, matplotlib
+- pmdarima
+
+
 
