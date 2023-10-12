@@ -53,7 +53,7 @@ Looker es una plataforma de inteligencia empresarial que permite a los usuarios 
 
 # 2. Automatización
 
-Con el fin de mantener los reportes en el tablero de control (dashboard) actualizado es preciso configurar algunas de las herramientas mencionadas anteriormente para que los datos se carguen de manera periódica y automaticamente.
+Con el fin de mantener los reportes en el tablero de control (dashboard) actualizado es preciso configurar algunas de las herramientas mencionadas anteriormente para que los datos se carguen de manera periódica y automáticamente.
 
 ## 2.1. Bigquery
 
@@ -61,19 +61,25 @@ En esta herramienta es preciso realizar 4 pasos principales si ya se tiene la co
 
 - Crear el conjunto de datos donde se van a guardar las tablas que contendrán los datos de las consultas.
 
-(imagen)
+![image](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/assets/128756948/1d0d666e-c86d-44bb-9da0-629a8458ca55)
 
 - Crear cada tabla en Bigquery que es donde se almacenará el resultado de cada consulta.
 
-(imagen)
+![image](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/assets/128756948/e025352d-56fc-43bb-8945-19267ff5544f)
 
 - Crear y guardar las consultas que se van a realizar a la base de datos externa
 
-(imagen)
+![image](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/assets/128756948/3ae16aa2-bd9e-455d-8d8e-f151ec07f178)
 
 - Programar cada consulta para que se ejecute de manera automática y periódicamente.
 
-(imagen)
+![image](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/assets/128756948/289aef0d-795b-48f8-9aa9-9e59361ffb3d)
+
+- Resultado final
+
+![image](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/assets/128756948/44f3f4fc-a574-428f-924a-637b431da372)
+
+![image](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/assets/128756948/48b3e8d3-1de1-4c5b-9b1c-c8c97d5a1df9)
 
 ## 2.2. Looker Studio
 
@@ -81,16 +87,20 @@ Para mantener los datos actualizados es preciso programar las siguientes tareas:
 
 - Agregar cada tabla como fuente de datos aparte
 
-(imagen)
+![image](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/assets/128756948/0bcbe405-360f-4c0e-996d-cd176ab4c233)
 
 - Configurar periodo de actualización por cada tabla
 
-(imagen)
+![image](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/assets/128756948/22f01a8a-1c61-4a58-8e98-991cb219ae1e)
+
+- Tablas cargadas
+
+![image](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/assets/128756948/cd2382ae-ba13-4376-ae25-2916ef9a068a)
 
 # 3. Dashboard
 
 Se obtiene un codigo para insertar el tablero de control en la página web
 
-(imagen)
+![image](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/assets/128756948/bf7e5456-3875-40b7-9452-5fe7a2cdc555)
 
 ![image](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/assets/128756948/c810f611-831e-47df-a696-bd16b694b54a)
