@@ -14,7 +14,7 @@
   - [4.5. Supuestos](#45-supuestos)
 - [5. Modelos propuestos de ML](#5-modelos-propuestos-de-ml)
   - [5.1. Modelo 1: Tendencia de la demanda](#51-modelo-1-tendencia-de-la-demanda)
-  - [5.2. Modelo 2: Sistema de recomendación de propiedades](#52-modelo-2-sistema-de-recomendación-de-propiedades)
+  - [5.2. Modelo 2: Estimación precio de venta](#52-modelo-2-estimación-precio-de-venta)
 - [6. Indicadores de rendimiento (KPI's)](#6-indicadores-de-rendimiento-kpis)
   - [6.1. KPI 1: Incremento del Rendimiento de Inversiones](#61-kpi-1-incremento-del-rendimiento-de-inversiones)
   - [6.2. KPI 2: Índice de Concentración de Cartera](#62-kpi-2-índice-de-concentración-de-cartera)
@@ -94,9 +94,9 @@ Brindar un servicio de asesoría inmobiliaria integral para ayudar al cliente a 
 
 Analiza el historial de demanda, que se refiere a la cantidad de ventas en el pasado, y utiliza esta información para proyectar la tendencia de demanda futura a lo largo de los próximos 5 años.
 
-## 5.2. Modelo 2: Sistema de recomendación de propiedades
+## 5.2. Modelo 2: Estimación precio de venta
 
-Analiza la correlación entre las características de una propiedad y su precio con el objetivo de identificar las características más influyentes en el valor de la propiedad. Esto permite comparar propiedades que comparten características similares y, a partir de esta información, proporcionar una recomendación del precio promedio para ese segmento específico de propiedades.
+Analiza las características más influyentes en el precio de los inmuebles y las utiliza para estimar el precio de venta posible para dicha propiedad.
 
 # 6. Indicadores de rendimiento (KPI's)
 
