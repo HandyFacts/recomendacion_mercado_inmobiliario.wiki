@@ -158,10 +158,13 @@ Aquí encontrarás una vasta colección de recursos, tutoriales, guías y docume
 👇 Dashboard
 </summary>
 
-- [Tabla de contenidos](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-dashboard#tabla-de-contenidos)
-  - [1. Gestión del proyecto](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-dashboard#1-gestión-del-proyecto)
-  - [2. Tecnología y herramientas](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-dashboard#2-tecnología-y-herramientas)
-  - [3. Glosario](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-dashboard#3-glosario)
+- [Tabla de contenidos](#tabla-de-contenidos)
+- [1. Dashboard](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-dashboard#1-dashboard)
+  - [1.1. Pipeline](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-dashboard#11-pipeline)
+  - [1.2. Cloud SQL](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-dashboard#12-cloud-sql)
+  - [1.3. BigQuery](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-dashboard#13-bigquery)
+  - [1.4. Looker Studio](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-dashboard#14-looker-studio)
+- [2. Tablero de control](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/wiki/4-dashboard#2-tablero-de-control)
 
 </details>
 
