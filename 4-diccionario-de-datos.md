@@ -83,9 +83,9 @@ Nuestro objetivo es brindarte la claridad y la orientación necesarias para que 
 | is_coming_soon      | Indica si la propiedad estará disponible próximamente.                                                         | bool         |
 | is_contingent       | Indica si la venta está sujeta a ciertas condiciones que deben cumplirse antes de que la venta sea definitiva. | bool         |
 | street_view_url     | URL para ver la vista de la calle de la propiedad.                                                             | str          |
-| sqft                | Metraje cuadrado de la propiedad.                                                                              | float        |
+| sqft                | Dimensión de la propiedad (dado en pies cuadrados).                                                                              | float        |
 | baths               | Número de baños en la propiedad.                                                                               | int          |
-| lot_sqft            | Metraje cuadrado del lote de la propiedad.                                                                     | float        |
+| lot_sqft            | Dimensión del lote de la propiedad (dado en pies cuadrados).                                                                     | float        |
 | year_built          | Año en que se construyó la propiedad.                                                                          | int          |
 | garage              | Número de plazas de garaje en la propiedad.                                                                    | int          |
 | stories             | Número de pisos o niveles en la propiedad.                                                                     | int          |
@@ -126,8 +126,8 @@ Nuestro objetivo es brindarte la claridad y la orientación necesarias para que 
 | is_coming_soon      | Indica si la propiedad estará disponible próximamente.                                      | bool          |
 | street_view_url     | URL para ver la vista de la calle de la propiedad.                                          | str           |
 | year_built          | Año en que se construyó la propiedad.                                                       | int           |
-| lot_sqft            | Metraje cuadrado del lote de la propiedad.                                                  | float         |
-| sqft                | Metraje cuadrado de la propiedad.                                                           | float         |
+| lot_sqft            | Dimensión del lote de la propiedad (dado en pies cuadrados).                                                  | float         |
+| sqft                | Dimensión del área construída de la propiedad (dado en pies cuadrados).                                                           | float         |
 | baths               | Número de baños en la propiedad.                                                            | int           |
 | garage              | Número de plazas de garaje en la propiedad.                                                 | int           |
 | stories             | Número de pisos o niveles en la propiedad.                                                  | int           |
