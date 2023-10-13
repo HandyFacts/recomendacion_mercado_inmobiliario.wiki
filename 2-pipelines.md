@@ -11,9 +11,7 @@
 
 ## 1. Pipeline
 
-![Pipeline](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/blob/main/src/logos/recorrido_datos.png)
-
-![Pipeline alimentación DW](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/blob/main/src/logos/preparacion_data_warehouse.png)
+![Pipeline](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/blob/main/src/logos/preparacion_data_warehouse.png)
 
 ## 2. Tecnologías
 ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
@@ -53,6 +51,8 @@ Escalabilidad y optimización: A medida que tu proceso de automatización crece,
 ![cfuncpng](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/blob/main/src/logos/dag_etl.png)
 
 ## 5. Data Warehouse
+
+![Pipeline preparación DW](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/blob/main/src/logos/recorrido_datos.png)
 
 El componente central de nuestra estructura de datos es Cloud sql Posgres. Utilizamos Posgres como nuestro Data Warehouse, donde se almacenan y gestionan todos los datos procesados después del ETL. Esta plataforma escalable y de alto rendimiento nos permite ejecutar consultas complejas y obtener resultados rápidos, lo que facilita la extracción de información valiosa.
 
