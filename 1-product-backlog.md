@@ -122,13 +122,10 @@ Analiza las características más influyentes en el precio de los inmuebles y la
 ## 6.3. KPI 3: Eficacia de las Predicciones
 
    - **Objetivo**:
-   Garantizar una eficacia media en torno a 0.8. Este KPI evalúa la precisión del modelo al predecir el valor de venta de un inmueble en comparación con el valor real al que finalmente se vendió el inmueble.
+   Garantizar una eficacia  en torno a 0.8. Este KPI evalúa la precisión del modelo al predecir el valor de venta de un inmueble en comparación con el valor real al que finalmente se vendió el inmueble.
 
    - **Fórmula para Eficacia por Transacción**:
    Eficacia por Transacción = (Valor Real de Venta - Valor Predicho por el Modelo) / Valor Real de Venta
-
-   - **Fórmula para Eficacia Media**:
-   Eficacia Media = Sumatoria de Eficacia / Número de Observaciones
 
 
 ## 6.4. KPI 4: Índice de Retorno de Inversión (ROI) en Predicciones
