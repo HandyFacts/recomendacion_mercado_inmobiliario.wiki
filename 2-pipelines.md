@@ -11,7 +11,8 @@
 
 ## 1. Pipeline
 
-![Pipeline alimentación DW](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/blob/main/src/logos/recorrido_datos.png)(https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/blob/main/src/logos/preparacion_data_warehouse.png)
+![Pipeline](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/blob/main/src/logos/recorrido_datos.png)
+![Pipeline alimentación DW](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/blob/main/src/logos/preparacion_data_warehouse.png)
 
 ## 2. Tecnologías
 ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
