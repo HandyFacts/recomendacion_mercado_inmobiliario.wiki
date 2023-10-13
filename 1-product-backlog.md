@@ -119,7 +119,7 @@ Analiza las características más influyentes en el precio de los inmuebles y la
    - **Fórmula para Índice de Concentración por Estado**:
   Índice de Concentración por Estado = Valor de los Inmuebles en el Estado / Valor Total de la Cartera
 
-## 6.3. KPI 3: Eficacia Media en Predicciones
+## 6.3. KPI 3: Eficacia de las Predicciones
 
    - **Objetivo**:
    Garantizar una eficacia media en torno a 0.8. Este KPI evalúa la precisión del modelo al predecir el valor de venta de un inmueble en comparación con el valor real al que finalmente se vendió el inmueble.
