@@ -12,6 +12,7 @@
 ## 1. Pipeline
 
 ![Pipeline](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/blob/main/src/logos/recorrido_datos.png)
+
 ![Pipeline alimentación DW](https://github.com/HandyFacts/recomendacion_mercado_inmobiliario/blob/main/src/logos/preparacion_data_warehouse.png)
 
 ## 2. Tecnologías
